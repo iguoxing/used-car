@@ -11,6 +11,16 @@
     <meta name="author" content="Eastar Motors">
     <link rel="canonical" href="https://used-car.cn/">
 
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+    <link rel="mask-icon" href="assets/logo.png" color="#dc2626">
+    <meta name="theme-color" content="#dc2626">
+    <meta name="msapplication-TileColor" content="#0a1224">
+    <meta name="msapplication-TileImage" content="assets/icon-192.png">
+
     <!-- Open Graph -->
     <meta property="og:title" content="Eastar Motors | China Used Car Export & New Vehicle Global Supplier">
     <meta property="og:description" content="Leading China used car & new vehicle exporter. 40+ brands, 1000+ cars ready to ship. Serving 30+ countries across Africa, Middle East, South America & Southeast Asia.">
@@ -104,11 +114,10 @@
         .logo { display: flex; align-items: center; gap: 12px; color: var(--white); }
         .logo-icon {
             width: 42px; height: 42px;
-            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
-            border-radius: 10px;
-            display: flex; align-items: center; justify-content: center;
-            font-weight: 900; font-size: 1rem; color: #fff;
-            box-shadow: 0 4px 14px rgba(225,29,72,0.35);
+            border-radius: 8px;
+            display: block;
+            object-fit: contain;
+            filter: drop-shadow(0 4px 12px rgba(225,29,72,0.35));
         }
         .logo-text { font-size: 1.25rem; font-weight: 800; letter-spacing: 0.3px; }
         .logo-text span { color: var(--primary-light); }
@@ -510,6 +519,33 @@
         .contact-form select option { background: var(--dark-2); }
         .contact-form .btn-primary { width: 100%; justify-content: center; margin-top: 8px; }
 
+        /* Form tabs (WhatsApp / Email switcher) */
+        .form-tabs {
+            display: flex; gap: 6px; padding: 4px; margin-bottom: 22px;
+            background: rgba(255,255,255,0.04); border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.06);
+        }
+        .form-tab {
+            flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+            padding: 10px 14px; font-size: 0.9rem; font-weight: 600;
+            background: transparent; color: rgba(255,255,255,0.55);
+            border: none; border-radius: 9px; cursor: pointer;
+            transition: background .25s, color .25s, box-shadow .25s;
+        }
+        .form-tab:hover { color: rgba(255,255,255,0.85); }
+        .form-tab.active {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: #fff;
+            box-shadow: 0 4px 14px rgba(225,29,72,0.4);
+        }
+        .form-pane { display: none; }
+        .form-pane.active { display: block; animation: fadeInPane .35s ease; }
+        @keyframes fadeInPane { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+        .form-hint {
+            margin-top: 12px; font-size: 0.78rem; color: rgba(255,255,255,0.35);
+            text-align: center;
+        }
+
         /* ========== Footer ========== */
         footer { background: #060d1a; color: rgba(255,255,255,0.45); padding: 64px 0 28px; }
         .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 44px; margin-bottom: 44px; }
@@ -602,7 +638,7 @@
 <header>
     <div class="container nav-wrap">
         <a href="#" class="logo">
-            <div class="logo-icon">E</div>
+            <img src="assets/logo.png" alt="Eastar Motors" class="logo-icon" width="42" height="42">
             <div>
                 <div class="logo-text">Eastar<span>&nbsp;Motors</span></div>
                 <span class="logo-sub">China Car Export</span>
@@ -1165,12 +1201,26 @@
 
             <div class="contact-form">
                 <h3>Request a Free Quote</h3>
-                <p class="form-sub">Fill in the form and send your inquiry via WhatsApp — reply within 24 hours.</p>
-                <form onsubmit="return redirectToWhatsApp(event)">
-                    <input type="text" id="formName" placeholder="Your Name *" required>
-                    <input type="text" id="formCountry" placeholder="Your Country / City *" required>
-                    <input type="email" id="formEmail" placeholder="Your Email">
-                    <select id="formType" required>
+                <p class="form-sub">We reply to all inquiries within 24 hours — choose WhatsApp for fast chat, or send by email.</p>
+
+                <!-- Tab switcher: WhatsApp vs Email -->
+                <div class="form-tabs" role="tablist">
+                    <button type="button" class="form-tab active" data-tab="wa" role="tab" aria-selected="true">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="#25d366"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm0 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 012.42 5.82c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.4-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 01-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24zM8.53 7.33c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2 0 1.18.86 2.32.98 2.48.12.16 1.7 2.92 4.24 3.98 2.54 1.06 2.54.71 3 .67.46-.04 1.48-.6 1.69-1.19.21-.59.21-1.09.14-1.19-.06-.1-.22-.16-.46-.28-.24-.12-1.48-.73-1.7-.81-.23-.08-.4-.12-.57.12-.17.24-.66.81-.8.98-.15.16-.3.18-.54.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.43-1.34-1.67-.14-.24-.01-.37.11-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.2-.47-.4-.4-.54-.41h-.46z"/></svg>
+                        WhatsApp
+                    </button>
+                    <button type="button" class="form-tab" data-tab="email" role="tab" aria-selected="false">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1 0 2 1 2 2v12c0 1-1 2-2 2H4c-1 0-2-1-2-2V6c0-1 1-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+                        Email
+                    </button>
+                </div>
+
+                <!-- WhatsApp form -->
+                <form id="waForm" onsubmit="return redirectToWhatsApp(event)" class="form-pane active" data-pane="wa">
+                    <input type="text" name="name" placeholder="Your Name *" required>
+                    <input type="text" name="country" placeholder="Your Country / City *" required>
+                    <input type="email" name="email" placeholder="Your Email">
+                    <select name="type" required>
                         <option value="">Vehicle Type *</option>
                         <option value="Used Cars">Used Cars</option>
                         <option value="New Cars">New Cars</option>
@@ -1178,8 +1228,30 @@
                         <option value="Auto Parts">Auto Parts</option>
                         <option value="Other">Other / Inquiry</option>
                     </select>
-                    <textarea id="formMsg" rows="4" placeholder="Tell us what you're looking for (brand, model, quantity, target price)..." required></textarea>
-                    <button type="submit" class="btn-primary">Send via WhatsApp &#8594;</button>
+                    <textarea name="message" rows="4" placeholder="Tell us what you're looking for (brand, model, quantity, target price)..." required></textarea>
+                    <button type="submit" class="btn-primary">Send via WhatsApp →</button>
+                </form>
+
+                <!-- Email form (FormSubmit.co - sends to izhaoguoxing@gmail.com) -->
+                <form id="emailForm" action="https://formsubmit.co/izhaoguoxing@gmail.com" method="POST" class="form-pane" data-pane="email">
+                    <input type="hidden" name="_subject" value="New Inquiry - Eastar Motors Website">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" value="https://used-car.cn/?inquiry=sent#contact">
+                    <input type="text" name="name" placeholder="Your Name *" required>
+                    <input type="text" name="country" placeholder="Your Country / City *" required>
+                    <input type="email" name="email" placeholder="Your Email *" required>
+                    <select name="type" required>
+                        <option value="">Vehicle Type *</option>
+                        <option value="Used Cars">Used Cars</option>
+                        <option value="New Cars">New Cars</option>
+                        <option value="EV / Hybrid">EV / Hybrid</option>
+                        <option value="Auto Parts">Auto Parts</option>
+                        <option value="Other">Other / Inquiry</option>
+                    </select>
+                    <textarea name="message" rows="4" placeholder="Tell us what you're looking for (brand, model, quantity, target price)..." required></textarea>
+                    <button type="submit" class="btn-primary">Send Inquiry by Email →</button>
+                    <p class="form-hint">Opens email client · Direct to izhaoguoxing@gmail.com</p>
                 </form>
             </div>
         </div>
@@ -1192,7 +1264,7 @@
         <div class="footer-grid">
             <div class="footer-brand">
                 <div class="logo">
-                    <div class="logo-icon">E</div>
+                    <img src="assets/logo.png" alt="Eastar Motors" class="logo-icon" width="42" height="42">
                     <div>
                         <div class="logo-text">Eastar<span>&nbsp;Motors</span></div>
                         <span class="logo-sub">China Car Export</span>
@@ -1268,15 +1340,44 @@
     // WhatsApp redirect from form
     function redirectToWhatsApp(event) {
         event.preventDefault();
-        const name = document.getElementById('formName').value;
-        const country = document.getElementById('formCountry').value;
-        const email = document.getElementById('formEmail').value;
-        const type = document.getElementById('formType').value;
-        const msg = document.getElementById('formMsg').value;
-        const text = `*New Inquiry - Eastar Motors*%0A%0A*Name:* ${encodeURIComponent(name)}%0A*Country:* ${encodeURIComponent(country)}%0A*Email:* ${encodeURIComponent(email || 'N/A')}%0A*Type:* ${encodeURIComponent(type)}%0A*Message:* ${encodeURIComponent(msg)}`;
-        window.open(`https://wa.me/8613067890063?text=${text}`, '_blank');
+        const f = event.target;
+        const name = f.name.value.trim();
+        const country = f.country.value.trim();
+        const email = f.email.value.trim();
+        const type = f.type.value;
+        const msg = f.message.value.trim();
+        const lines = [
+            '*New Inquiry - Eastar Motors*',
+            '',
+            '*Name:* ' + name,
+            '*Country:* ' + country,
+            '*Email:* ' + (email || 'N/A'),
+            '*Type:* ' + type,
+            '*Message:* ' + msg
+        ];
+        const text = encodeURIComponent(lines.join('\n'));
+        window.open('https://wa.me/8613067890063?text=' + text, '_blank');
         return false;
     }
+
+    // Tab switcher for the contact form (WhatsApp vs Email)
+    (function() {
+        const tabs = document.querySelectorAll('.form-tab');
+        const panes = document.querySelectorAll('.form-pane');
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                const target = tab.getAttribute('data-tab');
+                tabs.forEach(t => {
+                    const on = t === tab;
+                    t.classList.toggle('active', on);
+                    t.setAttribute('aria-selected', on ? 'true' : 'false');
+                });
+                panes.forEach(p => {
+                    p.classList.toggle('active', p.getAttribute('data-pane') === target);
+                });
+            });
+        });
+    })();
 
     // Scroll to top
     function scrollToTop() {
