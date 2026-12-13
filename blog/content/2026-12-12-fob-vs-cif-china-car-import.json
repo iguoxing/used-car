@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-12",
+ "slug": "fob-vs-cif-china-car-import",
+ "category": "Trade & Logistics",
+ "title": "FOB vs CIF When Importing Chinese Vehicles: Which Trade Term Costs Less?",
+ "description": "A clear comparison of FOB and CIF for vehicle imports from China: where cost and risk transfer, which documents each term involves, and how first-time importers should choose.",
+ "keywords": [
+  "FOB vs CIF car import",
+  "China car export Incoterms",
+  "CIF shipping used cars",
+  "FOB vehicle export"
+ ],
+ "reading_time": "7 min",
+ "intro": "The quote arrives, and there are two numbers: FOB and CIF. Choosing between them changes who books the vessel, who pays insurance, and where risk transfers &mdash; but it does not change the vehicle, the export license or the inspection report. Here is how to think about the choice for Chinese vehicle imports.",
+ "sections": [
+  {
+   "h2": "The definitions, minus the jargon",
+   "paras": [
+    "Under <strong>FOB (Free on Board)</strong>, the buyer arranges shipping; the supplier handles everything up to port loading. Under <strong>CIF (Cost, Insurance, Freight)</strong>, the supplier handles delivery to the destination port including shipping and insurance. Eastar Motors also offers door-to-door delivery for select destinations."
+   ],
+   "table": {
+    "caption": "Responsibility split",
+    "head": [
+     "Item",
+     "FOB",
+     "CIF"
+    ],
+    "rows": [
+     [
+      "Export license &amp; documentation",
+      "Supplier",
+      "Supplier"
+     ],
+     [
+      "Third-party inspection &amp; VIN matching",
+      "Supplier",
+      "Supplier"
+     ],
+     [
+      "Port loading &amp; container loading",
+      "Supplier",
+      "Supplier"
+     ],
+     [
+      "Ocean freight booking",
+      "Buyer",
+      "Supplier"
+     ],
+     [
+      "Cargo insurance",
+      "Buyer",
+      "Supplier"
+     ],
+     [
+      "Delivery to destination port",
+      "Buyer",
+      "Supplier"
+     ]
+    ]
+   }
+  },
+  {
+   "h2": "Where the cost difference really comes from",
+   "paras": [
+    "CIF is not automatically more expensive. It bundles freight and insurance into the supplier's price, which can be cheaper than what a first-time importer negotiates alone, because exporters book volume. FOB gives an experienced buyer with a freight forwarder the ability to optimise routes and consolidate shipments.",
+    "What matters is comparing like with like: confirm the destination port, whether insurance is included, and which documents are supplied under each quote. Without those three items, a cheaper number may simply be a narrower scope."
+   ]
+  },
+  {
+   "h2": "Risk transfer, in plain terms",
+   "paras": [
+    "Under FOB, once the vehicle is loaded at the port the buyer carries the shipping risk. Under CIF, the supplier carries it to the destination port, with cargo insurance in place. Either way, the pre-export compliance work &mdash; age limits, emissions, inspection, VIN-to-certificate matching and legal pre-clearance &mdash; happens before shipping and is not affected by the trade term."
+   ],
+   "bullets": [
+    "Ask which destination port the CIF quote covers",
+    "Confirm the cargo insurance is named in the document set",
+    "Keep commercial invoice, certificate of origin and bill of lading together",
+    "For select destinations, ask whether door-to-door is available"
+   ]
+  },
+  {
+   "h2": "A practical rule of thumb",
+   "paras": [
+    "If you already have a freight forwarder and import regularly, FOB gives you control. If this is your first order, or you are consolidating passenger cars with construction machinery or auto parts, CIF usually removes more operational friction than it adds cost. Door-to-door is worth asking about when inland delivery is the harder part of the journey."
+   ]
+  }
+ ],
+ "takeaways": [
+  "FOB puts freight and insurance with the buyer; CIF puts them with the supplier.",
+  "Export license, inspection and VIN matching are supplier responsibilities under both terms.",
+  "Compare quotes only after confirming destination port and insurance scope.",
+  "First-time importers and mixed orders usually benefit from CIF simplicity.",
+  "Door-to-door is available for select destinations &mdash; ask before assuming it is not."
+ ],
+ "faq": [
+  {
+   "q": "Does FOB or CIF change the export documentation?",
+   "a": "No. The MOFCOM export license, third-party inspection report, commercial invoice, certificate of origin and bill of lading are supplied under both terms; only freight booking and cargo insurance responsibility changes."
+  },
+  {
+   "q": "Which term is cheaper for a first container?",
+   "a": "There is no universal answer. CIF bundles freight and insurance into the supplier's volume rates; FOB lets an experienced buyer optimise with its own forwarder. Compare quotes on the same destination port and insurance scope."
+  },
+  {
+   "q": "Is door-to-door delivery available?",
+   "a": "Yes, for select destinations. Confirm availability when requesting a quotation and specify the final delivery location."
+  }
+ ],
+ "cta": "Send us your destination port and preferred term; we will quote both FOB and CIF side by side so you can compare on the same scope."
+}

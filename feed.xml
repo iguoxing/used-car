@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Eastar Motors Blog — Export Insights &amp; Buying Guides</title>
+    <link>https://used-car.cn/blog/</link>
+    <description>Daily guides on importing Chinese vehicles, construction machinery and electric heavy trucks.</description>
+    <language>en</language>
+    <lastBuildDate>Sun, 13 Dec 2026 11:14:13 +0800</lastBuildDate>
+    <atom:link href="https://used-car.cn/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How to Import Used Cars from China in 2026: A Step-by-Step Guide for Dealers</title>
+      <link>https://used-car.cn/blog/how-to-import-used-cars-from-china-2026.html</link>
+      <guid isPermaLink="true">https://used-car.cn/blog/how-to-import-used-cars-from-china-2026.html</guid>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
+      <category>Import Guide</category>
+      <description>A practical four-step workflow for dealers importing used and new Chinese vehicles, from compliance verification and third-party inspection to FOB/CIF shipping and market-ready inventory.</description>
+    </item>
+    <item>
+      <title>FOB vs CIF When Importing Chinese Vehicles: Which Trade Term Costs Less?</title>
+      <link>https://used-car.cn/blog/fob-vs-cif-china-car-import.html</link>
+      <guid isPermaLink="true">https://used-car.cn/blog/fob-vs-cif-china-car-import.html</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate>
+      <category>Trade &amp; Logistics</category>
+      <description>A clear comparison of FOB and CIF for vehicle imports from China: where cost and risk transfer, which documents each term involves, and how first-time importers should choose.</description>
+    </item>
+    <item>
+      <title>Jetour T2 Export Guide: Specifications, Target Markets and What Dealers Should Know</title>
+      <link>https://used-car.cn/blog/jetour-t2-export-guide.html</link>
+      <guid isPermaLink="true">https://used-car.cn/blog/jetour-t2-export-guide.html</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0800</pubDate>
+      <category>Model Focus</category>
+      <description>What importers should check when sourcing the Jetour T2 2025 2.0TD XWD 7-Seater, including body-type fit, RHD availability and the factors that shape an FOB quotation.</description>
+    </item>
+    <item>
+      <title>SuperPanther H3 vs M5: Comparing China&#x27;s 414 kWh and 600.9 kWh Electric Trucks</title>
+      <link>https://used-car.cn/blog/superpanther-h3-vs-m5-comparison.html</link>
+      <guid isPermaLink="true">https://used-car.cn/blog/superpanther-h3-vs-m5-comparison.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0800</pubDate>
+      <category>Electric Trucks</category>
+      <description>A spec-by-spec comparison of the SuperPanther H3 (414 kWh, 800V) and M5 (600.9 kWh, 600V) pure-electric tractor trucks, with the operational implications of each.</description>
+    </item>
+    <item>
+      <title>Importing Wheel Loaders from China: A Buyer&#x27;s Guide to SHANMON Models</title>
+      <link>https://used-car.cn/blog/shanmon-wheel-loader-buying-guide.html</link>
+      <guid isPermaLink="true">https://used-car.cn/blog/shanmon-wheel-loader-buying-guide.html</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
+      <category>Machinery</category>
+      <description>How to navigate the 16-model SHANMON wheel loader range, including 960EV / 970EV electric and hybrid units, 2-9 t loading classes and how to read a bilingual product spec sheet.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-10",
+ "slug": "superpanther-h3-vs-m5-comparison",
+ "category": "Electric Trucks",
+ "title": "SuperPanther H3 vs M5: Comparing China's 414 kWh and 600.9 kWh Electric Trucks",
+ "description": "A spec-by-spec comparison of the SuperPanther H3 (414 kWh, 800V) and M5 (600.9 kWh, 600V) pure-electric tractor trucks, with the operational implications of each.",
+ "keywords": [
+  "SuperPanther H3 vs M5",
+  "China electric heavy truck export",
+  "600 kWh electric tractor truck",
+  "速豹黑金刚 蓝锆石"
+ ],
+ "reading_time": "8 min",
+ "intro": "Eastar Motors lists two SuperPanther (速豹科技) pure-electric tractor trucks alongside its SHANMON machinery range: the <strong>H3 (速豹黑金刚 H3)</strong> and the <strong>M5 (速豹蓝锆石 M5 600 kWh)</strong>. Both are built for heavy haulage, but they make different bets on voltage platform, charging and battery capacity. Here is the comparison using the manufacturer spec-sheet figures reproduced in text on the Eastar Motors site.",
+ "sections": [
+  {
+   "h2": "Side-by-side specifications",
+   "paras": [
+    "These figures come directly from the product spec sheets; final configuration is confirmed per order."
+   ],
+   "table": {
+    "caption": "SuperPanther H3 vs M5",
+    "head": [
+     "Parameter",
+     "H3",
+     "M5"
+    ],
+    "rows": [
+     [
+      "Battery capacity",
+      "414 kWh LFP (CATL)",
+      "600.9 kWh LFP (CALB)"
+     ],
+     [
+      "Voltage platform",
+      "800 V",
+      "600 V"
+     ],
+     [
+      "Rated / peak power",
+      "394 / 692 kW",
+      "320 / 480 kW"
+     ],
+     [
+      "Peak charging",
+      "&gt; 440 kW, dual gun",
+      "&gt; 600 kW, triple gun"
+     ],
+     [
+      "Max charging current",
+      "536 A",
+      "900 A"
+     ],
+     [
+      "SOC 20&ndash;80%",
+      "&le; 36 min",
+      "&le; 40 min"
+     ],
+     [
+      "Dimensions (L&times;W)",
+      "7245&times;2550 mm",
+      "7475&times;2550 mm"
+     ],
+     [
+      "Curb weight",
+      "10120 kg (standard)",
+      "10900 kg"
+     ],
+     [
+      "Wheelbase",
+      "3600+1400 mm",
+      "3825+1350 mm"
+     ],
+     [
+      "Max speed",
+      "89 km/h",
+      "89 km/h"
+     ],
+     [
+      "Max gradeability",
+      "30%",
+      "25%"
+     ]
+    ]
+   }
+  },
+  {
+   "h2": "What the 800V vs 600V split means",
+   "paras": [
+    "The H3 runs an 800 V platform with a 414 kWh CATL LFP pack and dual-gun charging above 440 kW at up to 536 A, reaching SOC 20&ndash;80% in 36 minutes or less. The M5 runs a 600 V platform with a 600.9 kWh CALB pack and triple-gun charging above 600 kW at up to 900 A, reaching the same 20&ndash;80% window in 40 minutes or less.",
+    "In other words, the H3 prioritises a higher-voltage, faster-replenishment architecture with more peak power (692 kW) and better gradeability (30%); the M5 prioritises energy onboard with a much larger pack and higher absolute charging power."
+   ]
+  },
+  {
+   "h2": "Operational implications",
+   "paras": [
+    "Both trucks share a permanent-magnet synchronous motor with liquid and oil cooling, an integrated thermal management system with an ultra-low-temperature three-source heat pump, and driver assistance including AEBS, forward collision warning, lane departure warning, cruise control, OTA updates and fleet management.",
+    "For a fleet evaluating either truck, the decision rests on duty cycle and depot infrastructure: charging gun configuration and available current, route gradient, and how much energy needs to sit onboard between charging windows. Eastar Motors supplies the full Chinese/English spec sheet for both models on request."
+   ],
+   "bullets": [
+    "H3: 800 V, 414 kWh, 692 kW peak, &le;36 min charge, 30% gradeability",
+    "M5: 600 V, 600.9 kWh, &gt;600 kW triple-gun charge, 25% gradeability",
+    "Both: 89 km/h max speed, LFP chemistry, AEBS / OTA / fleet management",
+    "Confirm cab height variants and final configuration per order"
+   ]
+  },
+  {
+   "h2": "Export considerations",
+   "paras": [
+    "Electric heavy trucks fall outside passenger-car import rules in many markets. As with vehicles, the pre-export sequence starts with destination-country compliance verification, followed by documentation and shipping under FOB or CIF. Ask for the spec sheet in advance so local homologation questions can be answered before the order is placed."
+   ]
+  }
+ ],
+ "takeaways": [
+  "H3: 414 kWh CATL LFP on an 800V platform, 394/692 kW, &gt;440 kW dual-gun, &le;36 min to 80%.",
+  "M5: 600.9 kWh CALB LFP on a 600V platform, 320/480 kW, &gt;600 kW triple-gun, &le;40 min to 80%.",
+  "H3 has higher peak power and 30% gradeability; M5 carries substantially more energy onboard.",
+  "Both share 89 km/h max speed, LFP chemistry and the same driver-assistance and thermal-management stack.",
+  "Full bilingual spec sheets are available; final configuration is confirmed per order."
+ ],
+ "faq": [
+  {
+   "q": "What is the battery capacity of the SuperPanther H3 and M5?",
+   "a": "The H3 uses a 414 kWh LFP pack from CATL on an 800 V platform; the M5 uses a 600.9 kWh LFP pack from CALB on a 600 V platform."
+  },
+  {
+   "q": "How fast do they charge?",
+   "a": "The H3 reaches SOC 20-80% in 36 minutes or less with dual-gun charging above 440 kW; the M5 does it in 40 minutes or less with triple-gun charging above 600 kW."
+  },
+  {
+   "q": "Does Eastar Motors export electric heavy trucks?",
+   "a": "Yes. Eastar Motors supplies two SuperPanther pure-electric tractor trucks (H3 and M5) alongside 40 SHANMON construction machinery models, with full Chinese/English spec sheets for every model."
+  }
+ ],
+ "cta": "Need the H3 or M5 spec sheet, or a FOB/CIF quotation for your market? Send us your destination and duty cycle and we will confirm the right configuration."
+}

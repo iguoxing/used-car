@@ -1205,13 +1205,29 @@
         .model-index-links a { font-size: 0.74rem; color: #475569; background: #f1f5f9; padding: 4px 9px; border-radius: 5px; text-decoration: none; }
         .model-index-links a:hover { background: var(--primary); color: #fff; }
 
+        /* ========== Blog strip ========== */
+        .blog-strip { padding:90px 0; background:#fff; }
+        .blog-strip .section-tag { display:inline-block; background:rgba(225,29,72,0.1); color:var(--primary);
+            font-size:0.75rem; font-weight:800; letter-spacing:2px; text-transform:uppercase; padding:7px 16px; border-radius:20px; margin-bottom:14px; }
+        .blog-strip-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:40px; }
+        .blog-strip-card { border:1px solid #eef2f7; border-radius:14px; padding:22px; display:flex; flex-direction:column; transition:all .25s; }
+        .blog-strip-card:hover { transform:translateY(-5px); box-shadow:0 16px 40px rgba(11,20,38,0.1); border-color:transparent; }
+        .blog-strip-card .cat { color:var(--primary); font-size:0.7rem; font-weight:800; text-transform:uppercase; letter-spacing:1.2px; }
+        .blog-strip-card h3 { font-size:1.06rem; line-height:1.4; margin:10px 0; }
+        .blog-strip-card h3 a { color:var(--dark); }
+        .blog-strip-card h3 a:hover { color:var(--primary); }
+        .blog-strip-card p { color:var(--gray); font-size:0.86rem; line-height:1.55; flex:1; }
+        .blog-strip-card .meta { color:#94a3b8; font-size:0.76rem; margin-top:14px; }
+
         /* ========== Responsive ========== */
         @media (max-width: 1024px) {
             .cat-grid, .models-grid, .type-grid, .mach-grid, .adv-grid, .process-grid, .market-grid { grid-template-columns: repeat(2, 1fr); }
             .why-grid, .testi-grid { grid-template-columns: repeat(2, 1fr); }
             .about-grid, .contact-grid { grid-template-columns: 1fr; }
             .footer-grid { grid-template-columns: 1fr 1fr; }
+            .blog-strip-grid { grid-template-columns: repeat(2, 1fr); }
             .facts-grid, .spec-tables { grid-template-columns: 1fr; }
+            .blog-strip-grid { grid-template-columns: 1fr; }
             .hero-content h1 { font-size: 2.8rem; }
         }
         @media (max-width: 768px) {
@@ -1269,6 +1285,7 @@
                 <li><a href="#about">About</a></li>
                 <li><a href="#process">How to Import</a></li>
                 <li><a href="#faq">FAQ</a></li>
+                <li><a href="blog/">Blog</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
@@ -2036,7 +2053,7 @@
 </section>
 
 <!-- ========== Company Facts & Glossary ========== -->
-<section class="facts" aria-label="Company facts and glossary" id="facts" aria-label="Eastar Motors company facts and export glossary">
+<section class="facts" aria-label="Company facts and glossary">
     <div class="container">
         <div class="section-title">
             <div class="section-tag">Quick Facts</div>
@@ -2109,6 +2126,42 @@
         </div>
     </div>
 </section>
+
+<!-- BLOG:START -->
+<!-- ========== Latest Insights ========== -->
+<section class="blog-strip" id="insights" aria-label="Latest export insights from the Eastar Motors blog">
+    <div class="container">
+        <div class="section-title">
+            <div class="section-tag">Export Insights</div>
+            <h2>Latest from the Eastar Motors Blog</h2>
+            <p>Import guides, model comparisons and market regulations &mdash; updated daily</p>
+        </div>
+        <div class="blog-strip-grid">
+            <div class="blog-strip-card">
+                <span class="cat">Import Guide</span>
+                <h3><a href="blog/how-to-import-used-cars-from-china-2026.html">How to Import Used Cars from China in 2026: A Step-by-Step Guide for Dealers</a></h3>
+                <p>A practical four-step workflow for dealers importing used and new Chinese vehicles, from compliance verification and third-party inspection to FOB/CIF…</p>
+                <span class="meta">December 13, 2026 &middot; 9 min read</span>
+            </div>
+            <div class="blog-strip-card">
+                <span class="cat">Trade &amp; Logistics</span>
+                <h3><a href="blog/fob-vs-cif-china-car-import.html">FOB vs CIF When Importing Chinese Vehicles: Which Trade Term Costs Less?</a></h3>
+                <p>A clear comparison of FOB and CIF for vehicle imports from China: where cost and risk transfer, which documents each term involves, and how first-time…</p>
+                <span class="meta">December 12, 2026 &middot; 7 min read</span>
+            </div>
+            <div class="blog-strip-card">
+                <span class="cat">Model Focus</span>
+                <h3><a href="blog/jetour-t2-export-guide.html">Jetour T2 Export Guide: Specifications, Target Markets and What Dealers Should Know</a></h3>
+                <p>What importers should check when sourcing the Jetour T2 2025 2.0TD XWD 7-Seater, including body-type fit, RHD availability and the factors that shape an…</p>
+                <span class="meta">December 11, 2026 &middot; 6 min read</span>
+            </div>
+        </div>
+        <div class="more-models" style="text-align:center;margin-top:36px;">
+            <a href="blog/" class="btn-primary">Read All Articles &#8594;</a>
+        </div>
+    </div>
+</section>
+<!-- BLOG:END -->
 
 <!-- ========== Contact ========== -->
 <section class="contact" aria-label="Contact and quote request" id="contact">
@@ -2254,6 +2307,7 @@
                     <li><a href="#machinery">Machinery &amp; Trucks</a></li>
                     <li><a href="#process">How to Import</a></li>
                     <li><a href="#faq">FAQ</a></li>
+                    <li><a href="blog/">Export Insights Blog</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </div>
