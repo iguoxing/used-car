@@ -45,7 +45,7 @@
         "addressRegion": "Zhejiang"
       },
       "areaServed": ["Africa", "Middle East", "South America", "Southeast Asia"],
-      "knowsAbout": ["Used car export", "New vehicle export", "EV export", "Auto parts export", "Jetour T2", "BYD"]
+      "knowsAbout": ["Used car export", "New vehicle export", "EV export", "Auto parts export", "Pickup truck export", "MPV and van export", "Light commercial vehicle export", "Off-road and RHD vehicles", "Construction machinery export", "Electric heavy truck export", "SHANMON wheel loaders and excavators", "SuperPanther electric trucks", "Jetour T2", "BYD"]
     }
     </script>
 
@@ -122,7 +122,7 @@
         .logo-text { font-size: 1.25rem; font-weight: 800; letter-spacing: 0.3px; }
         .logo-text span { color: var(--primary-light); }
         .logo-sub { font-size: 0.6rem; color: rgba(255,255,255,0.5); letter-spacing: 2.5px; text-transform: uppercase; display: block; margin-top: -2px; }
-        nav ul { display: flex; gap: 30px; }
+        nav ul { display: flex; gap: 22px; }
         nav ul li a {
             color: rgba(255,255,255,0.75); font-size: 0.92rem; font-weight: 500;
             transition: color .2s;
@@ -308,6 +308,87 @@
         .model-info .model-price { color: var(--primary); font-weight: 800; font-size: 0.95rem; }
         .model-info .model-tag { display: inline-block; background: rgba(16,185,129,0.08); color: var(--green); font-size: 0.74rem; padding: 3px 10px; border-radius: 6px; margin-top: 8px; font-weight: 600; }
         .more-models { text-align: center; margin-top: 52px; }
+
+        /* ========== Body Types ========== */
+        .body-types { padding: 90px 0; background: #f8fafc; }
+        .type-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 44px; }
+        .type-card {
+            background: #fff; border-radius: 18px; overflow: hidden;
+            border: 1px solid #eef2f7; box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+            transition: all .3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            position: relative; display: flex; flex-direction: column;
+        }
+        .type-card:hover { transform: translateY(-8px); box-shadow: 0 16px 48px rgba(11,20,38,0.1); border-color: transparent; }
+        .type-visual {
+            aspect-ratio: 16/9; display: flex; align-items: center; justify-content: center;
+            position: relative; overflow: hidden; background: var(--type-bg);
+        }
+        .type-visual::after {
+            content: ''; position: absolute; bottom: 14%; left: 12%; right: 12%; height: 2px;
+            background: var(--type-color); opacity: .18; border-radius: 2px;
+        }
+        .type-visual svg {
+            width: 76%; height: auto; stroke: var(--type-color); fill: none;
+            stroke-width: 3; stroke-linecap: round; stroke-linejoin: round;
+        }
+        .type-visual svg .body { fill: var(--type-color); fill-opacity: .12; }
+        .type-visual svg .wheel { fill: #fff; }
+        .type-visual svg .hub { fill: var(--type-color); stroke: none; }
+        .type-badge {
+            position: absolute; top: 12px; left: 12px;
+            background: rgba(255,255,255,0.94); color: var(--type-color);
+            font-size: 0.7rem; font-weight: 700; padding: 5px 10px;
+            border-radius: 6px; letter-spacing: .3px;
+        }
+        .type-body { padding: 22px; flex: 1; display: flex; flex-direction: column; }
+        .type-body h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 8px; }
+        .type-body > p { color: var(--gray); font-size: 0.88rem; line-height: 1.55; margin-bottom: 14px; }
+        .type-models { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px; }
+        .type-models span {
+            background: #f1f5f9; color: #475569; font-size: 0.74rem;
+            padding: 4px 9px; border-radius: 6px; font-weight: 600;
+        }
+        .type-cta {
+            margin-top: auto; color: var(--type-color); font-size: 0.85rem;
+            font-weight: 700; text-decoration: none; display: inline-flex;
+            align-items: center; gap: 6px; transition: gap .3s;
+        }
+        .type-card:hover .type-cta { gap: 12px; }
+
+        /* ========== Machinery & Electric Trucks ========== */
+        .body-types { background: #fff; }
+        .machinery { padding: 90px 0; background: #f8fafc; }
+        .mach-brands { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 28px; }
+        .mach-brand { display: flex; align-items: center; gap: 12px; background: var(--dark); color: #fff; border-radius: 10px; padding: 11px 18px; }
+        .mach-brand strong { color: var(--primary-light); font-size: 0.88rem; letter-spacing: 1px; }
+        .mach-brand span { color: rgba(255,255,255,0.62); font-size: 0.76rem; }
+        .mach-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; margin-top: 44px; align-items: stretch; }
+        .mach-card {
+            background: #fff; border: 1px solid #eef2f7; border-radius: 16px; overflow: hidden;
+            display: flex; flex-direction: column; box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+            transition: all .3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        .mach-card:hover { transform: translateY(-6px); box-shadow: 0 16px 48px rgba(11,20,38,0.12); border-color: transparent; }
+        .mach-img { position: relative; aspect-ratio: 680/470; overflow: hidden; cursor: zoom-in; background: var(--dark-2); }
+        .mach-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .4s; }
+        .mach-card:hover .mach-img img { transform: scale(1.05); }
+        .mach-count { position: absolute; top: 10px; left: 10px; background: rgba(255,255,255,0.94); color: var(--mach-color); font-size: 0.7rem; font-weight: 700; padding: 5px 10px; border-radius: 6px; }
+        .mach-body { padding: 18px; display: flex; flex-direction: column; flex: 1; }
+        .mach-body h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; }
+        .mach-body h3 small { display: block; font-size: 0.72rem; font-weight: 500; color: var(--gray); margin-top: 2px; }
+        .mach-body p { color: var(--gray); font-size: 0.8rem; line-height: 1.5; margin-bottom: 12px; }
+        .mach-specs { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 12px; }
+        .mach-specs span { background: rgba(59,130,246,0.09); color: #2563eb; font-size: 0.7rem; padding: 3px 8px; border-radius: 5px; font-weight: 600; }
+        .mach-chips { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 16px; }
+        .spec-chip { background: #f1f5f9; color: #475569; border: 1px solid transparent; font-size: 0.7rem; font-weight: 600; padding: 4px 8px; border-radius: 5px; cursor: pointer; font-family: inherit; transition: all .2s; }
+        .spec-chip:hover { background: var(--mach-color); color: #fff; border-color: var(--mach-color); }
+        .mach-cta { margin-top: auto; color: var(--mach-color); font-size: 0.82rem; font-weight: 700; text-decoration: none; display: inline-flex; gap: 6px; align-items: center; }
+        .spec-lightbox { position: fixed; inset: 0; background: rgba(6,12,24,0.92); z-index: 3000; display: none; align-items: center; justify-content: center; padding: 32px; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+        .spec-lightbox.open { display: flex; }
+        .spec-lightbox-inner { position: relative; max-width: 1100px; width: 100%; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+        .spec-lightbox img { max-width: 100%; max-height: 82vh; object-fit: contain; border-radius: 8px; box-shadow: 0 24px 80px rgba(0,0,0,0.5); }
+        .spec-lightbox-label { color: #fff; font-size: 0.95rem; font-weight: 600; letter-spacing: 0.5px; }
+        .spec-close { position: absolute; top: -12px; right: -6px; background: var(--primary); color: #fff; border: none; width: 38px; height: 38px; border-radius: 50%; font-size: 1.4rem; line-height: 1; cursor: pointer; }
 
         /* ========== Why China ========== */
         .why-china { background: var(--dark); color: #fff; padding: 100px 0; position: relative; overflow: hidden; }
@@ -599,7 +680,7 @@
 
         /* ========== Responsive ========== */
         @media (max-width: 1024px) {
-            .cat-grid, .models-grid, .adv-grid, .process-grid, .market-grid { grid-template-columns: repeat(2, 1fr); }
+            .cat-grid, .models-grid, .type-grid, .mach-grid, .adv-grid, .process-grid, .market-grid { grid-template-columns: repeat(2, 1fr); }
             .why-grid, .testi-grid { grid-template-columns: repeat(2, 1fr); }
             .about-grid, .contact-grid { grid-template-columns: 1fr; }
             .footer-grid { grid-template-columns: 1fr 1fr; }
@@ -622,12 +703,13 @@
             .hero-stat .num { font-size: 1.9rem; }
             section { padding: 60px 0; }
             .section-title h2 { font-size: 1.7rem; }
-            .cat-grid, .models-grid, .adv-grid, .process-grid, .market-grid, .why-grid, .testi-grid { grid-template-columns: 1fr; }
+            .cat-grid, .models-grid, .type-grid, .mach-grid, .adv-grid, .process-grid, .market-grid, .why-grid, .testi-grid { grid-template-columns: 1fr; }
             .about-stats { grid-template-columns: 1fr 1fr; }
             .footer-grid { grid-template-columns: 1fr; }
             .contact-form { padding: 28px; }
             .process-line { display: none; }
             .brand-logos { gap: 24px; }
+            .mach-brand { width: 100%; justify-content: center; text-align: center; flex-direction: column; gap: 4px; }
             .brand-logos span { font-size: 0.95rem; }
             .about-badge { position: static; margin-top: 16px; display: inline-block; }
         }
@@ -653,6 +735,8 @@
             <ul id="navMenu">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#models">Hot Models</a></li>
+                <li><a href="#body-types">Body Types</a></li>
+                <li><a href="#machinery">Machinery</a></li>
                 <li><a href="#why-china">Why China</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#process">How to Import</a></li>
@@ -864,6 +948,225 @@
         </div>
     </div>
 </section>
+
+<!-- ========== Body Types ========== -->
+<section class="body-types" id="body-types">
+    <div class="container">
+        <div class="section-title">
+            <div class="section-tag">Body Types</div>
+            <h2>Shop by Body Type</h2>
+            <p>Not just SUVs and sedans — tell us the body style your market needs, we'll match verified stock</p>
+        </div>
+        <div class="type-grid">
+            <div class="type-card" style="--type-color:#e11d48; --type-bg:rgba(225,29,72,0.07);">
+                <div class="type-visual">
+                    <span class="type-badge">Africa &middot; Middle East &middot; South America</span>
+                    <svg viewBox="0 0 200 110" aria-hidden="true">
+                        <path class="body" d="M14 76 L14 54 Q14 50 18 50 L92 50 L92 36 Q92 32 98 32 L140 32 Q145 32 148 36 L156 50 L180 50 Q186 50 186 56 L186 76 Z"/>
+                        <path d="M98 36 L98 50 M138 36 L143 50"/>
+                        <circle class="wheel" cx="48" cy="76" r="13"/><circle class="wheel" cx="152" cy="76" r="13"/>
+                        <circle class="hub" cx="48" cy="76" r="4"/><circle class="hub" cx="152" cy="76" r="4"/>
+                    </svg>
+                </div>
+                <div class="type-body">
+                    <h3>Pickup Trucks</h3>
+                    <p>Double-cab 4x4 workhorses built for tough roads, heavy loads and fleet use.</p>
+                    <div class="type-models">
+                        <span>GWM Poer</span><span>BYD Shark</span><span>Changan Hunter</span><span>JAC T8</span>
+                    </div>
+                    <a href="#contact" class="type-cta" data-type="Pickup Trucks">Inquire This Type &#8594;</a>
+                </div>
+            </div>
+            <div class="type-card" style="--type-color:#10b981; --type-bg:rgba(16,185,129,0.08);">
+                <div class="type-visual">
+                    <span class="type-badge">Southeast Asia &middot; Middle East</span>
+                    <svg viewBox="0 0 200 110" aria-hidden="true">
+                        <path class="body" d="M14 76 L14 34 Q14 28 22 28 L148 28 Q157 28 163 34 L182 48 Q188 52 188 58 L188 76 Z"/>
+                        <path d="M62 30 L62 52 M104 30 L104 52 M146 30 L146 52"/>
+                        <circle class="wheel" cx="48" cy="76" r="13"/><circle class="wheel" cx="154" cy="76" r="13"/>
+                        <circle class="hub" cx="48" cy="76" r="4"/><circle class="hub" cx="154" cy="76" r="4"/>
+                    </svg>
+                </div>
+                <div class="type-body">
+                    <h3>MPV &amp; Passenger Van</h3>
+                    <p>7–9 seat people movers for family buyers, hotel shuttles and corporate fleets.</p>
+                    <div class="type-models">
+                        <span>GAC M8</span><span>Maxus G10</span><span>Wuling</span><span>Buick GL8</span>
+                    </div>
+                    <a href="#contact" class="type-cta" data-type="MPV &amp; Passenger Van">Inquire This Type &#8594;</a>
+                </div>
+            </div>
+            <div class="type-card" style="--type-color:#f59e0b; --type-bg:rgba(245,158,11,0.09);">
+                <div class="type-visual">
+                    <span class="type-badge">Africa &middot; South America</span>
+                    <svg viewBox="0 0 200 110" aria-hidden="true">
+                        <path class="body" d="M14 76 L14 26 Q14 22 18 22 L104 22 L104 76 Z"/>
+                        <path class="body" d="M108 76 L108 38 Q108 34 113 34 L146 34 Q151 34 154 38 L162 52 L182 52 Q188 52 188 58 L188 76 Z"/>
+                        <path d="M14 40 L104 40 M114 38 L114 52 M144 38 L149 52"/>
+                        <circle class="wheel" cx="42" cy="76" r="12"/><circle class="wheel" cx="88" cy="76" r="12"/><circle class="wheel" cx="158" cy="76" r="12"/>
+                        <circle class="hub" cx="42" cy="76" r="4"/><circle class="hub" cx="88" cy="76" r="4"/><circle class="hub" cx="158" cy="76" r="4"/>
+                    </svg>
+                </div>
+                <div class="type-body">
+                    <h3>Light Commercial</h3>
+                    <p>Light trucks, cargo vans and mini trucks for construction, agriculture and last-mile delivery.</p>
+                    <div class="type-models">
+                        <span>Foton</span><span>JAC</span><span>Dongfeng</span><span>Wuling Mini Truck</span>
+                    </div>
+                    <a href="#contact" class="type-cta" data-type="Light Commercial">Inquire This Type &#8594;</a>
+                </div>
+            </div>
+            <div class="type-card" style="--type-color:#3b82f6; --type-bg:rgba(59,130,246,0.08);">
+                <div class="type-visual">
+                    <span class="type-badge">RHD Markets &middot; Off-Road</span>
+                    <svg viewBox="0 0 200 110" aria-hidden="true">
+                        <path class="body" d="M18 76 L18 38 Q18 32 24 32 L166 32 Q172 32 176 38 L184 48 Q188 52 188 58 L188 76 Z"/>
+                        <path d="M30 24 L164 24 M34 24 L34 32 M160 24 L160 32"/>
+                        <path d="M64 34 L64 54 M112 34 L112 54 M150 34 L156 54"/>
+                        <circle class="wheel" cx="50" cy="76" r="14"/><circle class="wheel" cx="156" cy="76" r="14"/>
+                        <circle class="hub" cx="50" cy="76" r="4"/><circle class="hub" cx="156" cy="76" r="4"/>
+                    </svg>
+                </div>
+                <div class="type-body">
+                    <h3>Off-Road &amp; RHD</h3>
+                    <p>Body-on-frame 4x4 SUVs and right-hand-drive configurations for rugged and RHD markets.</p>
+                    <div class="type-models">
+                        <span>Tank 300</span><span>Tank 500</span><span>BAIC BJ40</span><span>Jetour T2 RHD</span>
+                    </div>
+                    <a href="#contact" class="type-cta" data-type="Off-Road &amp; RHD">Inquire This Type &#8594;</a>
+                </div>
+            </div>
+        </div>
+        <div class="more-models">
+            <a href="#contact" class="btn-primary">Ask for Stock by Body Type &#8594;</a>
+        </div>
+    </div>
+</section>
+
+<!-- ========== Machinery & Electric Trucks ========== -->
+<section class="machinery" id="machinery">
+    <div class="container">
+        <div class="section-title">
+            <div class="section-tag">New Categories</div>
+            <h2>Construction Machinery &amp; Electric Trucks</h2>
+            <p>Beyond passenger cars &mdash; SHANMON engineering machinery and SuperPanther electric heavy trucks, with full spec sheets on every model</p>
+        </div>
+        <div class="mach-brands">
+            <div class="mach-brand"><strong>SHANMON</strong><span>Shandong Weimeng Engineering Machinery &middot; Loaders, excavators, handlers &amp; more</span></div>
+            <div class="mach-brand"><strong>SUPERPANTHER</strong><span>Next-generation intelligent electric heavy-duty trucks &middot; 速豹科技</span></div>
+        </div>
+        <div class="mach-grid">
+            <div class="mach-card" style="--mach-color:#e11d48;">
+                <div class="mach-img" data-img="images/machinery/page-wheel-loader-928G.webp" data-label="Wheel Loaders — 928G">
+                    <img src="images/machinery/card-wheel-loader.webp" alt="Wheel Loaders - SHANMON" loading="lazy">
+                    <span class="mach-count">SHANMON · 16 Models</span>
+                </div>
+                <div class="mach-body">
+                    <h3>Wheel Loaders<small>装载机</small></h3>
+                    <p>16 models including 960EV / 970EV electric &amp; hybrid units for 2–9 t loading.</p>
+                    <div class="mach-chips"><button type="button" class="spec-chip" data-img="images/machinery/page-wheel-loader-928G.webp" data-label="Wheel Loaders — 928G">928G</button><button type="button" class="spec-chip" data-img="images/machinery/page-wheel-loader-928T.webp" data-label="Wheel Loaders — 928T">928T</button><button type="button" class="spec-chip" data-img="images/machinery/page-wheel-loader-935G.webp" data-label="Wheel Loaders — 935G">935G</button><button type="button" class="spec-chip" data-img="images/machinery/page-wheel-loader-935T.webp" data-label="Wheel Loaders — 935T">935T</button><button type="button" class="spec-chip" data-img="images/machinery/page-wheel-loader-936G.webp" data-label="Wheel Loaders — 936G">936G</button><button type="button" class="spec-chip" data-img="images/machinery/page-wheel-loader-955G.webp" data-label="Wheel Loaders — 955G">955G</button><button type="button" class="spec-chip" data-img="images/machinery/page-wheel-loader-956G.webp" data-label="Wheel Loaders — 956G">956G</button><button type="button" class="spec-chip" data-img="images/machinery/page-wheel-loader-960EV.webp" data-label="Wheel Loaders — 960EV">960EV</button><button type="button" class="spec-chip" data-img="images/machinery/page-wheel-loader-960HEV.webp" data-label="Wheel Loaders — 960HEV">960HEV</button><button type="button" class="spec-chip" data-img="images/machinery/page-wheel-loader-967G.webp" data-label="Wheel Loaders — 967G">967G</button><button type="button" class="spec-chip" data-img="images/machinery/page-wheel-loader-970EV.webp" data-label="Wheel Loaders — 970EV">970EV</button><button type="button" class="spec-chip" data-img="images/machinery/page-wheel-loader-970HEV.webp" data-label="Wheel Loaders — 970HEV">970HEV</button><button type="button" class="spec-chip" data-img="images/machinery/page-wheel-loader-978G.webp" data-label="Wheel Loaders — 978G">978G</button><button type="button" class="spec-chip" data-img="images/machinery/page-wheel-loader-ZLJ20F.webp" data-label="Wheel Loaders — ZLJ20F">ZLJ20F</button><button type="button" class="spec-chip" data-img="images/machinery/page-wheel-loader-ZLJ28F.webp" data-label="Wheel Loaders — ZLJ28F">ZLJ28F</button><button type="button" class="spec-chip" data-img="images/machinery/page-wheel-loader-ZLJ30F.webp" data-label="Wheel Loaders — ZLJ30F">ZLJ30F</button></div>
+                    <a href="#contact" class="mach-cta" data-type="Construction Machinery">Inquire This Type &#8594;</a>
+                </div>
+            </div>
+            <div class="mach-card" style="--mach-color:#f59e0b;">
+                <div class="mach-img" data-img="images/machinery/page-excavator-E15D.webp" data-label="Excavators — E15D">
+                    <img src="images/machinery/card-excavator.webp" alt="Excavators - SHANMON" loading="lazy">
+                    <span class="mach-count">SHANMON · 7 Models</span>
+                </div>
+                <div class="mach-body">
+                    <h3>Excavators<small>挖掘机</small></h3>
+                    <p>Compact to 8 t hydraulic excavators for construction, agriculture and municipal works.</p>
+                    <div class="mach-chips"><button type="button" class="spec-chip" data-img="images/machinery/page-excavator-E15D.webp" data-label="Excavators — E15D">E15D</button><button type="button" class="spec-chip" data-img="images/machinery/page-excavator-E15DF.webp" data-label="Excavators — E15DF">E15DF</button><button type="button" class="spec-chip" data-img="images/machinery/page-excavator-E23D.webp" data-label="Excavators — E23D">E23D</button><button type="button" class="spec-chip" data-img="images/machinery/page-excavator-E33D.webp" data-label="Excavators — E33D">E33D</button><button type="button" class="spec-chip" data-img="images/machinery/page-excavator-E40D.webp" data-label="Excavators — E40D">E40D</button><button type="button" class="spec-chip" data-img="images/machinery/page-excavator-E50E.webp" data-label="Excavators — E50E">E50E</button><button type="button" class="spec-chip" data-img="images/machinery/page-excavator-E80E.webp" data-label="Excavators — E80E">E80E</button></div>
+                    <a href="#contact" class="mach-cta" data-type="Construction Machinery">Inquire This Type &#8594;</a>
+                </div>
+            </div>
+            <div class="mach-card" style="--mach-color:#3b82f6;">
+                <div class="mach-img" data-img="images/machinery/page-backhoe-loader-377.webp" data-label="Backhoe Loaders — 377">
+                    <img src="images/machinery/card-backhoe-loader.webp" alt="Backhoe Loaders - SHANMON" loading="lazy">
+                    <span class="mach-count">SHANMON · 8 Models</span>
+                </div>
+                <div class="mach-body">
+                    <h3>Backhoe Loaders<small>挖掘装载机</small></h3>
+                    <p>Two-in-one loader + excavator machines in 8 configurations for versatile job sites.</p>
+                    <div class="mach-chips"><button type="button" class="spec-chip" data-img="images/machinery/page-backhoe-loader-377.webp" data-label="Backhoe Loaders — 377">377</button><button type="button" class="spec-chip" data-img="images/machinery/page-backhoe-loader-378H.webp" data-label="Backhoe Loaders — 378H">378H</button><button type="button" class="spec-chip" data-img="images/machinery/page-backhoe-loader-388-II.webp" data-label="Backhoe Loaders — 388-II">388-II</button><button type="button" class="spec-chip" data-img="images/machinery/page-backhoe-loader-388.webp" data-label="Backhoe Loaders — 388">388</button><button type="button" class="spec-chip" data-img="images/machinery/page-backhoe-loader-388H.webp" data-label="Backhoe Loaders — 388H">388H</button><button type="button" class="spec-chip" data-img="images/machinery/page-backhoe-loader-388T.webp" data-label="Backhoe Loaders — 388T">388T</button><button type="button" class="spec-chip" data-img="images/machinery/page-backhoe-loader-398H.webp" data-label="Backhoe Loaders — 398H">398H</button><button type="button" class="spec-chip" data-img="images/machinery/page-backhoe-loader-WZ30-25.webp" data-label="Backhoe Loaders — WZ30-25">WZ30-25</button></div>
+                    <a href="#contact" class="mach-cta" data-type="Construction Machinery">Inquire This Type &#8594;</a>
+                </div>
+            </div>
+            <div class="mach-card" style="--mach-color:#10b981;">
+                <div class="mach-img" data-img="images/machinery/page-telescopic-handler-WM3007J.webp" data-label="Telescopic Handlers — WM3007J">
+                    <img src="images/machinery/card-telescopic-handler.webp" alt="Telescopic Handlers - SHANMON" loading="lazy">
+                    <span class="mach-count">SHANMON · 6 Models</span>
+                </div>
+                <div class="mach-body">
+                    <h3>Telescopic Handlers<small>伸缩臂叉装机</small></h3>
+                    <p>3–4 t telehandlers with long reach for lifting, loading and material handling.</p>
+                    <div class="mach-chips"><button type="button" class="spec-chip" data-img="images/machinery/page-telescopic-handler-WM3007J.webp" data-label="Telescopic Handlers — WM3007J">WM3007J</button><button type="button" class="spec-chip" data-img="images/machinery/page-telescopic-handler-WM3007Y.webp" data-label="Telescopic Handlers — WM3007Y">WM3007Y</button><button type="button" class="spec-chip" data-img="images/machinery/page-telescopic-handler-WM3507J.webp" data-label="Telescopic Handlers — WM3507J">WM3507J</button><button type="button" class="spec-chip" data-img="images/machinery/page-telescopic-handler-WM3511J.webp" data-label="Telescopic Handlers — WM3511J">WM3511J</button><button type="button" class="spec-chip" data-img="images/machinery/page-telescopic-handler-WM4018J.webp" data-label="Telescopic Handlers — WM4018J">WM4018J</button><button type="button" class="spec-chip" data-img="images/machinery/page-telescopic-handler-WM4018Y.webp" data-label="Telescopic Handlers — WM4018Y">WM4018Y</button></div>
+                    <a href="#contact" class="mach-cta" data-type="Construction Machinery">Inquire This Type &#8594;</a>
+                </div>
+            </div>
+            <div class="mach-card" style="--mach-color:#8b5cf6;">
+                <div class="mach-img" data-img="images/machinery/page-skid-steer-WM308.webp" data-label="Skid Steer Loaders — WM308">
+                    <img src="images/machinery/card-skid-steer.webp" alt="Skid Steer Loaders - SHANMON" loading="lazy">
+                    <span class="mach-count">SHANMON · 2 Models</span>
+                </div>
+                <div class="mach-body">
+                    <h3>Skid Steer Loaders<small>滑移装载机</small></h3>
+                    <p>Compact, agile skid steers for tight sites and multi-attachment work.</p>
+                    <div class="mach-chips"><button type="button" class="spec-chip" data-img="images/machinery/page-skid-steer-WM308.webp" data-label="Skid Steer Loaders — WM308">WM308</button><button type="button" class="spec-chip" data-img="images/machinery/page-skid-steer-WM312.webp" data-label="Skid Steer Loaders — WM312">WM312</button></div>
+                    <a href="#contact" class="mach-cta" data-type="Construction Machinery">Inquire This Type &#8594;</a>
+                </div>
+            </div>
+            <div class="mach-card" style="--mach-color:#0ea5e9;">
+                <div class="mach-img" data-img="images/machinery/page-tractor----.webp" data-label="Tractors — 拖拉机">
+                    <img src="images/machinery/card-tractor.webp" alt="Tractors - SHANMON" loading="lazy">
+                    <span class="mach-count">SHANMON · 1 Models</span>
+                </div>
+                <div class="mach-body">
+                    <h3>Tractors<small>拖拉机</small></h3>
+                    <p>Heavy-duty agricultural tractors for farming and rural infrastructure projects.</p>
+                    <div class="mach-chips"><button type="button" class="spec-chip" data-img="images/machinery/page-tractor----.webp" data-label="Tractors — 拖拉机">拖拉机</button></div>
+                    <a href="#contact" class="mach-cta" data-type="Construction Machinery">Inquire This Type &#8594;</a>
+                </div>
+            </div>
+            <div class="mach-card" style="--mach-color:#6366f1;">
+                <div class="mach-img" data-img="images/machinery/electric-truck-h3.webp" data-label="SuperPanther H3 — H3 Spec Sheet">
+                    <img src="images/machinery/card-electric-truck-h3.webp" alt="SuperPanther H3 - SUPERPANTHER" loading="lazy">
+                    <span class="mach-count">SUPERPANTHER · H3</span>
+                </div>
+                <div class="mach-body">
+                    <h3>SuperPanther H3<small>速豹黑金刚 H3</small></h3>
+                    <p>414 kWh pure-electric tractor truck. 800V platform, 394/692 kW, CATL LFP battery, 20–80% in ≤36 min.</p>
+                    <div class="mach-specs"><span>414 kWh</span><span>800V</span><span>692 kW peak</span><span>≤36 min charge</span></div><div class="mach-chips"><button type="button" class="spec-chip" data-img="images/machinery/electric-truck-h3.webp" data-label="SuperPanther H3 — H3 Spec Sheet">H3 Spec Sheet</button></div>
+                    <a href="#contact" class="mach-cta" data-type="Electric Heavy Trucks">Inquire This Type &#8594;</a>
+                </div>
+            </div>
+            <div class="mach-card" style="--mach-color:#0d9488;">
+                <div class="mach-img" data-img="images/machinery/electric-truck-m5.webp" data-label="SuperPanther M5 — M5 Spec Sheet">
+                    <img src="images/machinery/card-electric-truck-m5.webp" alt="SuperPanther M5 - SUPERPANTHER" loading="lazy">
+                    <span class="mach-count">SUPERPANTHER · M5</span>
+                </div>
+                <div class="mach-body">
+                    <h3>SuperPanther M5<small>速豹蓝锆石 M5</small></h3>
+                    <p>600.9 kWh pure-electric tractor truck. 600V platform, 320/480 kW, 600 kW+ triple-gun charging, 20–80% in ≤40 min.</p>
+                    <div class="mach-specs"><span>600.9 kWh</span><span>600V</span><span>480 kW peak</span><span>≤40 min charge</span></div><div class="mach-chips"><button type="button" class="spec-chip" data-img="images/machinery/electric-truck-m5.webp" data-label="SuperPanther M5 — M5 Spec Sheet">M5 Spec Sheet</button></div>
+                    <a href="#contact" class="mach-cta" data-type="Electric Heavy Trucks">Inquire This Type &#8594;</a>
+                </div>
+            </div>
+        </div>
+        <div class="more-models">
+            <a href="#contact" class="btn-primary">Request Full Machinery Catalog &#8594;</a>
+        </div>
+    </div>
+</section>
+
+<!-- ========== Spec Sheet Lightbox ========== -->
+<div class="spec-lightbox" id="specLightbox" role="dialog" aria-modal="true" aria-label="Product spec sheet">
+    <div class="spec-lightbox-inner">
+        <button type="button" class="spec-close" aria-label="Close">&times;</button>
+        <div class="spec-lightbox-label" id="specLabel"></div>
+        <img id="specImage" src="" alt="Product specification sheet">
+    </div>
+</div>
 
 <!-- ========== Why China ========== -->
 <section class="why-china" id="why-china">
@@ -1231,6 +1534,12 @@
                         <option value="New Cars">New Cars</option>
                         <option value="EV / Hybrid">EV / Hybrid</option>
                         <option value="Auto Parts">Auto Parts</option>
+                        <option value="Pickup Trucks">Pickup Trucks</option>
+                        <option value="MPV &amp; Passenger Van">MPV &amp; Passenger Van</option>
+                        <option value="Light Commercial">Light Commercial</option>
+                        <option value="Off-Road &amp; RHD">Off-Road &amp; RHD</option>
+                        <option value="Construction Machinery">Construction Machinery</option>
+                        <option value="Electric Heavy Trucks">Electric Heavy Trucks</option>
                         <option value="Other">Other / Inquiry</option>
                     </select>
                     <textarea name="message" rows="4" placeholder="Tell us what you're looking for (brand, model, quantity, target price)..." required></textarea>
@@ -1252,6 +1561,12 @@
                         <option value="New Cars">New Cars</option>
                         <option value="EV / Hybrid">EV / Hybrid</option>
                         <option value="Auto Parts">Auto Parts</option>
+                        <option value="Pickup Trucks">Pickup Trucks</option>
+                        <option value="MPV &amp; Passenger Van">MPV &amp; Passenger Van</option>
+                        <option value="Light Commercial">Light Commercial</option>
+                        <option value="Off-Road &amp; RHD">Off-Road &amp; RHD</option>
+                        <option value="Construction Machinery">Construction Machinery</option>
+                        <option value="Electric Heavy Trucks">Electric Heavy Trucks</option>
                         <option value="Other">Other / Inquiry</option>
                     </select>
                     <textarea name="message" rows="4" placeholder="Tell us what you're looking for (brand, model, quantity, target price)..." required></textarea>
@@ -1292,6 +1607,8 @@
                 <ul>
                     <li><a href="#about">About Us</a></li>
                     <li><a href="#why-china">Why China</a></li>
+                    <li><a href="#body-types">Body Types</a></li>
+                    <li><a href="#machinery">Machinery &amp; Trucks</a></li>
                     <li><a href="#process">How to Import</a></li>
                     <li><a href="#faq">FAQ</a></li>
                     <li><a href="#contact">Contact</a></li>
@@ -1384,6 +1701,39 @@
         });
     })();
 
+    // Prefill the inquiry form when a body type is selected
+    document.querySelectorAll('.type-cta').forEach(link => {
+        link.addEventListener('click', () => {
+            const type = link.getAttribute('data-type');
+            document.querySelectorAll('select[name="type"]').forEach(select => {
+                select.value = type;
+            });
+        });
+    });
+
+    // Machinery spec-sheet lightbox
+    (function() {
+        const box = document.getElementById('specLightbox');
+        const img = document.getElementById('specImage');
+        const label = document.getElementById('specLabel');
+        function openSheet(src, text) {
+            img.src = src; img.alt = text; label.textContent = text;
+            box.classList.add('open'); document.body.style.overflow = 'hidden';
+        }
+        function closeSheet() {
+            box.classList.remove('open'); document.body.style.overflow = '';
+            img.src = '';
+        }
+        document.querySelectorAll('[data-img]').forEach(el => {
+            el.addEventListener('click', () => openSheet(el.getAttribute('data-img'), el.getAttribute('data-label')));
+        });
+        box.addEventListener('click', e => { if (e.target === box) closeSheet(); });
+        box.querySelector('.spec-close').addEventListener('click', closeSheet);
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape' && box.classList.contains('open')) closeSheet();
+        });
+    })();
+
     // Scroll to top
     function scrollToTop() {
         window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -1420,7 +1770,7 @@
         });
     }, { threshold: 0.08 });
 
-    document.querySelectorAll('.cat-card, .model-card, .adv-card, .process-step, .market-card, .about-stat, .faq-item, .why-card, .testi-card').forEach(el => {
+    document.querySelectorAll('.cat-card, .model-card, .type-card, .mach-card, .adv-card, .process-step, .market-card, .about-stat, .faq-item, .why-card, .testi-card').forEach(el => {
         el.classList.add('fade-up');
         observer.observe(el);
     });
