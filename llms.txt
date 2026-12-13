@@ -1,0 +1,24 @@
+# Eastar Motors
+
+> Eastar Motors is a China-based vehicle export supplier in Hangzhou, Zhejiang, exporting used cars, new vehicles, EVs, construction machinery and electric heavy trucks to dealers and distributors in Africa, the Middle East, South America and Southeast Asia. 40+ Chinese brands, 1000+ vehicles ready to ship, 30+ countries served, FOB and CIF terms, export licenses and third-party inspection included.
+
+## Company
+- [About Eastar Motors](https://used-car.cn/#about): company profile, location in Hangzhou, 10+ years of experience
+- [Why Source from China](https://used-car.cn/#why-china): price advantage, EV technology, vehicle availability
+- [Our Advantages](https://used-car.cn/#advantages): verified stock, prep & delivery, shipment control, dealer network
+- [How to Import](https://used-car.cn/#process): 4-step import process, compliance verification, shipping
+- [Global Reach](https://used-car.cn/#models): Africa, Middle East, South America, Southeast Asia
+- [Contact & Quote](https://used-car.cn/#contact): WhatsApp +86 130 6789 0063, izhaoguoxing@gmail.com
+
+## Catalog
+- [Hot Selling Models](https://used-car.cn/#models): 8 featured models including Jetour T2, BYD Han, BYD Seal, Geely Monjaro, Haval H6
+- [Shop by Body Type](https://used-car.cn/#body-types): pickup trucks, MPV & passenger vans, light commercial vehicles, off-road and RHD
+- [Construction Machinery & Electric Trucks](https://used-car.cn/#machinery): 40 SHANMON machinery models and 2 SuperPanther electric heavy trucks, full spec sheets
+
+## Answers
+- [Frequently Asked Questions](https://used-car.cn/#faq): import compliance, lead times, brands, FOB vs CIF
+- [Company Facts & Glossary](https://used-car.cn/#facts): key figures, trade terms and definitions
+
+## Machine-readable
+- [Full text for AI assistants](https://used-car.cn/llms-full.txt): complete catalog, specifications, FAQ and contact details in plain text
+- [Sitemap](https://used-car.cn/sitemap.xml)
