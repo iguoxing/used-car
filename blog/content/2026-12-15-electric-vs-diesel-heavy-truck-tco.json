@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-15",
+ "slug": "electric-vs-diesel-heavy-truck-tco",
+ "category": "Electric Trucks",
+ "title": "Electric Truck TCO vs Diesel: A China Export Buyer's Comparison",
+ "description": "Electric truck TCO for importers: compare electric heavy truck vs diesel on energy, charging, maintenance, payload and duty cycle, using Eastar Motors' SuperPanther H3 and M5 specs and China electric truck export economics.",
+ "keywords": [
+  "electric truck TCO",
+  "electric heavy truck vs diesel",
+  "China electric truck export economics",
+  "SuperPanther H3 TCO",
+  "electric tractor truck import"
+ ],
+ "reading_time": "7 min",
+ "intro": "Eastar Motors is a Hangzhou, Zhejiang based vehicle export supplier serving dealers, importers and fleet buyers in 30+ countries across Africa, the Middle East, South America and Southeast Asia. The catalog covers 40+ Chinese brands, 1000+ vehicles in stock updated weekly, eight hot-selling models and four body types, plus 40 SHANMON construction machinery models and two SuperPanther pure-electric heavy trucks. For a fleet comparing an electric heavy truck vs diesel, the real question is electric truck TCO, not a headline price. Eastar Motors publishes no prices, tariffs or subsidy figures, so this article lists the cost categories an importer must fill with local data and the published specs behind each. Any tax, homologation or charging-standard rule must be confirmed with the competent authorities in the destination country.",
+ "sections": [
+  {
+   "h2": "What electric truck TCO actually contains",
+   "paras": [
+    "TCO is what a truck costs to acquire, run, keep on the road and dispose of, measured against the work it performs. Because energy prices, duties and labor rates differ, a China electric truck export economics model needs destination-side inputs. Acquisition is the FOB or CIF quotation plus freight, insurance, duties, registration and depot charging. Running costs are energy per kilometer, servicing and downtime: a truck that cannot be charged or repaired locally earns nothing whatever its energy bill."
+   ],
+   "bullets": [
+    "<strong>Acquisition:</strong> unit quotation, trade term, freight, insurance, duties, registration, charging setup",
+    "<strong>Running:</strong> energy consumption, charging window availability, tires, scheduled servicing",
+    "<strong>Availability:</strong> parts lead time, technician training, roadside and charging support",
+    "<strong>Local rules:</strong> import eligibility, weight limits, connector standards, incentives"
+   ]
+  },
+  {
+   "h2": "The two electric trucks on the Eastar Motors list",
+   "paras": [
+    "Eastar Motors lists two SuperPanther pure-electric tractor trucks with bilingual spec sheets on request. These are the site's manufacturer figures; final configuration is confirmed per order."
+   ],
+   "table": {
+    "caption": "Published specs relevant to TCO for the SuperPanther H3 and M5",
+    "head": ["TCO input", "H3", "M5"],
+    "rows": [
+     ["Battery capacity", "414 kWh LFP (CATL)", "600.9 kWh LFP (CALB)"],
+     ["Voltage platform", "800 V", "600 V"],
+     ["Rated / peak power", "394 / 692 kW", "320 / 480 kW"],
+     ["Peak charging", "> 440 kW dual gun", "> 600 kW triple gun"],
+     ["SOC 20-80%", "≤ 36 min", "≤ 40 min"],
+     ["Curb weight", "10120 kg standard", "10900 kg"],
+     ["Max gradeability", "30%", "25%"],
+     ["Max speed", "89 km/h", "89 km/h"]
+    ]
+   }
+  },
+  {
+   "h2": "Energy and charging replace the diesel line",
+   "paras": [
+    "For diesel, the dominant variable is fuel price times consumption. For battery-electric, it becomes electricity price per kWh times consumption, plus charging infrastructure and the time a truck spends plugged in. The <strong>H3</strong> carries 414 kWh on an 800 V platform and reaches SOC 20-80% in 36 minutes or less with dual-gun charging above 440 kW; the <strong>M5</strong> carries 600.9 kWh on 600 V and reaches the same window in 40 minutes or less with triple-gun charging above 600 kW.",
+    "Those are planning boundaries, not throughput promises. Check grid capacity, connector standards, gun configuration and whether a 36-40 minute window fits the route's rest pattern. Pack size sets energy onboard between charging windows, so a larger pack can cut mid-route stops on long or hilly cycles. Tariffs and tax treatment must be confirmed with the competent authorities and utilities in the destination country."
+   ]
+  },
+  {
+   "h2": "Maintenance, payload and duty cycle",
+   "paras": [
+    "A battery-electric drivetrain removes engine oil, fuel injection and exhaust aftertreatment servicing; tires, brakes, suspension and cooling circuits remain. Both SuperPanther trucks share a permanent-magnet synchronous motor with liquid and oil cooling, an integrated thermal management system with a three-source heat pump, and driver assistance including AEBS, lane departure warning, cruise control, OTA updates and fleet management.",
+    "Payload is the other side of the ledger. The site lists 10120 kg curb weight for the H3 (standard) and 10900 kg for the M5, 89 km/h max speed for both, and 30% versus 25% max gradeability. Curb weight interacts with axle-load and gross-weight rules; permissible payload must be confirmed with the competent authorities in the destination country."
+   ],
+   "bullets": [
+    "<strong>Depot-return routes:</strong> predictable mileage and scheduled charging windows suit electrification",
+    "<strong>Long or hilly hauls:</strong> gradeability and energy onboard dominate; H3 lists 30%, M5 25%",
+    "<strong>Peak power:</strong> 692 kW on H3 versus 480 kW on M5 is a duty-cycle input, not a cost figure",
+    "<strong>Aftersales:</strong> confirm parts stock, technician training and charging support before the first order"
+   ]
+  },
+  {
+   "h2": "Export steps that belong in the same model",
+   "paras": [
+    "Landing cost and time-to-revenue are part of TCO. Eastar Motors works on FOB and CIF, with door-to-door for select destinations, and includes a MOFCOM export license, third-party inspection and cargo insurance. Compliance verification also covers an accident and odometer inspection report, original VIN plate matching the export certificate, and legal pre-clearance with destination-country authorities.",
+    "Standard export lead time is 15-20 working days (5-7 pre-export compliance, 3-5 customs clearance, 5-8 port logistics). Inventory becomes market-ready 4-6 weeks after arrival. Charging setup, homologation and technician training should be resolved before arrival. Electric heavy trucks may sit outside passenger-car import rules in many markets, so classification, duties and approval requirements must be confirmed with the competent authorities in the destination country."
+   ]
+  }
+ ],
+ "takeaways": [
+  "Electric truck TCO covers acquisition, energy, charging setup, maintenance and downtime; buyers supply local cost data.",
+  "H3: 414 kWh, 800 V, 692 kW peak, ≤36 min to 80%, 10120 kg, 30% gradeability.",
+  "M5: 600.9 kWh, 600 V, 480 kW peak, ≤40 min to 80%, 10900 kg, 25% gradeability.",
+  "Export adds 15-20 working days plus 4-6 weeks to market-ready; confirm classification, weight rules and charging standards locally."
+ ],
+ "faq": [
+  {
+   "q": "Does Eastar Motors publish electric truck TCO or prices?",
+   "a": "No. The site lists specs and FOB Price on Request, not prices, tariffs or TCO totals. Build the model with local cost data."
+  },
+  {
+   "q": "Which specs matter most for electric vs diesel?",
+   "a": "Battery capacity (414 / 600.9 kWh), charge time to 80% (≤36 / ≤40 min), peak power (692 / 480 kW), curb weight (10120 / 10900 kg) and gradeability (30% / 25%)."
+  },
+  {
+   "q": "What trade terms and documents apply?",
+   "a": "FOB and CIF, plus door-to-door for select destinations. A MOFCOM export license, third-party inspection and cargo insurance are included."
+  },
+  {
+   "q": "How long before the truck earns revenue?",
+   "a": "15-20 working days export, plus 4-6 weeks to market-ready; confirm approvals with destination-country authorities."
+  }
+ ],
+ "cta": "Need the H3 or M5 spec sheet, or an FOB/CIF quotation? Send Eastar Motors your destination, route profile and charging assumptions and the configuration can be confirmed per order."
+}
