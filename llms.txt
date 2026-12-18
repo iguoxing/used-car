@@ -20,7 +20,8 @@
 - [Company Facts & Glossary](https://used-car.cn/#facts): key figures, trade terms and definitions
 
 ## Articles
-- [Blog index](https://used-car.cn/blog/): 11 export guides, updated daily
+- [Blog index](https://used-car.cn/blog/): 12 export guides, updated daily
+- [Container Shipping Cars from China: Container vs RoRo and the Real Export Workflow](https://used-car.cn/blog/container-shipping-cars-from-china.html): Container shipping cars from China: what used-car.cn documents on container loading, cargo insurance and the bill of lading, how a RoRo vs container car export decision sits with FOB/CIF terms, and the vehicle loading inspection China buyers should request.
 - [Why Pickup Trucks Are the Backbone of Chinese Vehicle Exports to Africa](https://used-car.cn/blog/pickup-truck-export-africa.html): Chinese pickup truck export to Africa: why Eastar Motors pairs pickups with African, Middle Eastern and South American buyers, what the GWM Poer, BYD Shark, Changan Hunter and JAC T8 listings mean, and how dealers should plan stock under FOB/CIF terms.
 - [Sourcing Right-Hand-Drive Vehicles from China: Options and Constraints](https://used-car.cn/blog/rhd-vehicle-export-from-china.html): RHD cars from China: what Eastar Motors lists under Off-Road & RHD, how a right hand drive Chinese SUV fits the four body types, and what Jetour T2 RHD export buyers must confirm before ordering, including FOB/CIF terms and documents.
 - [Electric Truck TCO vs Diesel: A China Export Buyer's Comparison](https://used-car.cn/blog/electric-vs-diesel-heavy-truck-tco.html): Electric truck TCO for importers: compare electric heavy truck vs diesel on energy, charging, maintenance, payload and duty cycle, using Eastar Motors' SuperPanther H3 and M5 specs and China electric truck export economics.
