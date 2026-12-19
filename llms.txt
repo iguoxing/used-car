@@ -20,7 +20,8 @@
 - [Company Facts & Glossary](https://used-car.cn/#facts): key figures, trade terms and definitions
 
 ## Articles
-- [Blog index](https://used-car.cn/blog/): 12 export guides, updated daily
+- [Blog index](https://used-car.cn/blog/): 13 export guides, updated daily
+- [MOFCOM Export License Explained: The Document Behind Every China Car Export](https://used-car.cn/blog/mofcom-export-license-explained.html): MOFCOM export license explained for importers: who issues the China vehicle export license, the export certificate VIN check, the commercial invoice, COO and bill of lading, and why to request copies before payment.
 - [Container Shipping Cars from China: Container vs RoRo and the Real Export Workflow](https://used-car.cn/blog/container-shipping-cars-from-china.html): Container shipping cars from China: what used-car.cn documents on container loading, cargo insurance and the bill of lading, how a RoRo vs container car export decision sits with FOB/CIF terms, and the vehicle loading inspection China buyers should request.
 - [Why Pickup Trucks Are the Backbone of Chinese Vehicle Exports to Africa](https://used-car.cn/blog/pickup-truck-export-africa.html): Chinese pickup truck export to Africa: why Eastar Motors pairs pickups with African, Middle Eastern and South American buyers, what the GWM Poer, BYD Shark, Changan Hunter and JAC T8 listings mean, and how dealers should plan stock under FOB/CIF terms.
 - [Sourcing Right-Hand-Drive Vehicles from China: Options and Constraints](https://used-car.cn/blog/rhd-vehicle-export-from-china.html): RHD cars from China: what Eastar Motors lists under Off-Road & RHD, how a right hand drive Chinese SUV fits the four body types, and what Jetour T2 RHD export buyers must confirm before ordering, including FOB/CIF terms and documents.
