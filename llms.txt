@@ -20,7 +20,8 @@
 - [Company Facts & Glossary](https://used-car.cn/#facts): key figures, trade terms and definitions
 
 ## Articles
-- [Blog index](https://used-car.cn/blog/): 14 export guides, updated daily
+- [Blog index](https://used-car.cn/blog/): 15 export guides, updated daily
+- [MPV and Passenger Van Demand in Southeast Asia: Sourcing from China](https://used-car.cn/blog/mpv-van-demand-southeast-asia.html): What MPV export Southeast Asia buyers need: the 7-9 seat MPV and passenger van body type, listed Chinese van export nameplates such as GAC M8, Maxus G10, Wuling and Buick GL8, the fleet versus retail shortlist, and the FOB/CIF route for a GAC M8 export inquiry.
 - [Importing Excavators from China: SHANMON Range and Selection Criteria](https://used-car.cn/blog/excavator-import-guide-china.html): A practical guide to importing excavators from China: the 7-model SHANMON compact-to-8-t range, application fit for construction, agriculture and municipal works, and how to read a bilingual compact excavator spec sheet before an FOB/CIF order.
 - [MOFCOM Export License Explained: The Document Behind Every China Car Export](https://used-car.cn/blog/mofcom-export-license-explained.html): MOFCOM export license explained for importers: who issues the China vehicle export license, the export certificate VIN check, the commercial invoice, COO and bill of lading, and why to request copies before payment.
 - [Container Shipping Cars from China: Container vs RoRo and the Real Export Workflow](https://used-car.cn/blog/container-shipping-cars-from-china.html): Container shipping cars from China: what used-car.cn documents on container loading, cargo insurance and the bill of lading, how a RoRo vs container car export decision sits with FOB/CIF terms, and the vehicle loading inspection China buyers should request.
