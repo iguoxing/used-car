@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-22",
+ "slug": "chinese-ev-export-charging-standards",
+ "title": "Exporting Chinese EVs: Charging Standards and Infrastructure Questions to Ask",
+ "category": "EV & Technology",
+ "description": "A buyer-side checklist for the Chinese EV export charging standard question: why GB/T charging export labels do not guarantee local compatibility, what to confirm on connectors and voltage, how to plan home and depot EV import infrastructure, and the Eastar Motors order route for EV and hybrid models.",
+ "keywords": [
+  "Chinese EV export charging standard",
+  "GB/T charging export",
+  "EV import infrastructure",
+  "Chinese EV charging connector",
+  "EV and hybrid export China"
+ ],
+ "reading_time": "7 min",
+ "intro": "Eastar Motors, based in Hangzhou, Zhejiang, exports to <strong>30+ countries</strong> across Africa, the Middle East, South America and Southeast Asia, and lists <strong>EV &amp; Hybrid</strong> among its vehicle types. Three <strong>BYD</strong> models carry EV tags: the <strong>Seal 2024 EV Long Range AWD</strong> (EV / Electric), and the <strong>Han DM-i 2023 Champion Edition</strong> and <strong>Song PLUS DM-i 2024 Flagship PLUS</strong> (EV / Hybrid). This checklist covers the <strong>Chinese EV export charging standard</strong> question, <strong>GB/T charging export</strong> assumptions and <strong>EV import infrastructure</strong>.",
+ "sections": [
+  {
+   "h2": "What the site publishes about EV models",
+   "paras": [
+    "The catalog gives powertrain labels, not charging sheets. The Seal is EV / Electric; the Han DM-i and Song PLUS DM-i are EV / Hybrid, so their buyers can fall back on petrol where charging is thin.",
+    "Eastar Motors publishes no per-model connector type, charger rating or battery capacity for passenger EVs; detailed charging figures on the site belong to the separate SuperPanther electric heavy trucks."
+   ],
+   "table": {
+    "caption": "EV tags on Eastar Motors and questions to confirm in writing",
+    "head": ["Listed model", "Site tag", "Question to confirm in writing"],
+    "rows": [
+     ["BYD Seal 2024 EV Long Range AWD", "EV / Electric", "AC/DC connector type, charger rating, export or domestic configuration"],
+     ["BYD Han DM-i 2023 Champion Edition", "EV / Hybrid", "Charge port standard, charging time, petrol powertrain"],
+     ["BYD Song PLUS DM-i 2024 Flagship PLUS", "EV / Hybrid", "Same checks, plus home charging fit"],
+     ["Other models from 40+ brands", "Petrol, hybrid or EV", "Ask whether the unit is battery-electric or hybrid"]
+    ]
+   }
+  },
+  {
+   "h2": "Why GB/T charging export assumptions break",
+   "paras": [
+    "GB/T is the Chinese national standard family for domestic charging interfaces, so <strong>GB/T charging export</strong> is a warning flag: a China-market EV is normally built for the connector and AC supply its home market uses. Eastar Motors publishes no per-model connector data, so treat domestic configuration as unverified for your market.",
+    "Markets differ in connector families, single- or three-phase AC supply and vehicle voltage architecture. An adapter changes the physical interface only, not what the on-board charger accepts. Permitted connectors and installations <strong>must be confirmed with the competent authorities in the destination country</strong> and the local network operator."
+   ],
+   "bullets": [
+    "Ask for exact AC and DC connector types in writing",
+    "Confirm export or domestic-market configuration",
+    "Confirm the AC input the on-board charger accepts",
+    "Test one unit on local public DC charging first"
+   ]
+  },
+  {
+   "h2": "Home and depot charging: sizing EV import infrastructure",
+   "paras": [
+    "EV import infrastructure starts with where vehicles charge. Private buyers need off-street parking and suitable power; fleet buyers should ask how many units charge at once and what the site's supply can carry, questions for a qualified installer and utility.",
+    "For fleets, charging time sets the duty cycle: EV / Hybrid models tolerate unpredictable routes, while battery-electric units like the Seal suit predictable daily routes with dependable charging.",
+    "Electric heavy trucks are a separate class. The SuperPanther <strong>H3</strong> (414 kWh, 800 V, 692 kW peak, SOC 20&ndash;80% in 36 minutes or less) and <strong>M5</strong> (600.9 kWh, 600 V, 480 kW peak, 20&ndash;80% in 40 minutes or less) are manufacturer spec-sheet figures for trucks, not passenger cars. Depot high-power DC capacity and grid connection must be confirmed with the destination country's competent authorities and utility."
+   ],
+   "bullets": [
+    "AC input and DC connector the planned chargers use",
+    "For trucks, whether the depot can deliver high-power DC matching the 800 V H3 or 600 V M5"
+   ]
+  },
+  {
+   "h2": "Aftersales, battery warranty and parts",
+   "paras": [
+    "The homepage FAQ cites battery warranties, high-temperature-adapted range capability and localized after-sales support as signs of Chinese new energy maturity. No warranty terms are published per model, so ask in writing for duration, battery coverage, who performs warranty work locally and parts supply.",
+    "The catalog lists full-series auto parts and accessories, relevant for high-voltage items such as cables, connectors and on-board chargers. Every unit includes third-party accident and mileage inspection; for EVs, ask whether a battery health check can be added and whether high-temperature range data exists for the exact model."
+   ]
+  },
+  {
+   "h2": "Order route, documents and timeline",
+   "paras": [
+    "Terms are <strong>FOB</strong> and <strong>CIF</strong>, with door-to-door delivery to select destinations. Published documents are the <strong>MOFCOM export license</strong>, third-party accident and mileage inspection, commercial invoice, COO, bill of lading and cargo insurance, with container loading supervision and vessel booking.",
+    "Lead time is <strong>15&ndash;20 working days</strong> from purchase, with inventory market-ready <strong>4&ndash;6 weeks</strong> after arrival. Stock covers 1000+ vehicles updated weekly, 40+ brands, 8 hot-selling models and 4 body types, plus 40 SHANMON machinery models and SuperPanther trucks. Import classification, homologation, charging permits and EV incentives <strong>must be confirmed with the competent authorities in the destination country</strong>."
+   ]
+  }
+ ],
+ "takeaways": [
+  "Site tags: BYD Seal 2024 EV / Electric; Han DM-i 2023 and Song PLUS DM-i 2024 EV / Hybrid; no passenger-car charging specs published.",
+  "GB/T is China's domestic charging standard family; a China-market connector is not automatically compatible with destination charging.",
+  "Plan EV import infrastructure first: charging location, AC input, connector, grid capacity and who certifies it.",
+  "SuperPanther H3 (414 kWh, 800V, 692 kW peak, 36 min or less) and M5 (600.9 kWh, 600V, 480 kW peak, 40 min or less) are trucks with separate high-power charging needs."
+ ],
+ "faq": [
+  {
+   "q": "Does Eastar Motors publish the charging connector for each EV?",
+   "a": "No. Models carry EV / Electric or EV / Hybrid tags, but no connector, charger or battery spec is published for passenger EVs. Ask for the AC and DC connector, charger rating and export configuration in writing."
+  },
+  {
+   "q": "Can a Chinese-market EV use local chargers without modification?",
+   "a": "Not automatically. Connectors, AC supply and voltage architecture vary by market, and adapters do not change what the on-board charger accepts. Confirm permitted connectors with the destination country's competent authorities."
+  },
+  {
+   "q": "What should a fleet buyer prepare before an EV order arrives?",
+   "a": "Decide where vehicles charge, how many charge at once, the chargers' AC input and DC connector, and whether site supply can carry the load; confirm local charging rules with the competent authorities."
+  },
+  {
+   "q": "What documents and timeline apply to an EV or hybrid order?",
+   "a": "MOFCOM export license, third-party inspection, commercial invoice, COO, bill of lading and cargo insurance; 15-20 working days from purchase, market-ready 4-6 weeks after arrival."
+  }
+ ],
+ "cta": "Tell us your destination country, the models you are considering and where the vehicles will be charged; we will share current EV and hybrid availability, confirm the configuration in writing and quote FOB or CIF."
+}
