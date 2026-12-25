@@ -20,7 +20,8 @@
 - [Company Facts & Glossary](https://used-car.cn/#facts): key figures, trade terms and definitions
 
 ## Articles
-- [Blog index](https://used-car.cn/blog/): 18 export guides, updated daily
+- [Blog index](https://used-car.cn/blog/): 19 export guides, updated daily
+- [The Pre-Export Compliance Checklist Every Vehicle Importer Should Use](https://used-car.cn/blog/import-compliance-checklist-dealers.html): A vehicle import compliance checklist built from published site facts: pre-export verification of destination age and emissions rules, China car export documents, VIN and inspection checks, and the FOB/CIF timeline dealers must clear before payment.
 - [Backhoe Loader Export Guide from China: One Machine, Two Jobs](https://used-car.cn/blog/backhoe-loader-export-guide.html): A fact-based backhoe loader export China guide: the SHANMON backhoe loader range of 8 configurations, how to read the 388H backhoe loader spec sheet, and the FOB/CIF documents, timeline and destination checks that apply to a machinery order.
 - [Chinese Used Car Price Advantage: Why Units Can Be 30-50% Cheaper Than Japanese Ones](https://used-car.cn/blog/used-car-price-advantage-china.html): A fact-based look at the Chinese used car price advantage and the China vs Japan used car export comparison: where the site's stated 30-50% figure comes from, why cheap used cars from China still need condition and spec verification, and what FOB/CIF and export documents cover.
 - [Exporting Chinese EVs: Charging Standards and Infrastructure Questions to Ask](https://used-car.cn/blog/chinese-ev-export-charging-standards.html): A buyer-side checklist for the Chinese EV export charging standard question: why GB/T charging export labels do not guarantee local compatibility, what to confirm on connectors and voltage, how to plan home and depot EV import infrastructure, and the Eastar Motors order route for EV and hybrid models.
