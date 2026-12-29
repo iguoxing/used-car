@@ -5,8 +5,16 @@
     <link>https://used-car.cn/blog/</link>
     <description>Daily guides on importing Chinese vehicles, construction machinery and electric heavy trucks.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 15:19:42 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:58:55 +0800</lastBuildDate>
     <atom:link href="https://used-car.cn/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Electric and Hybrid Wheel Loaders: What the 960EV and 970EV Change on Site</title>
+      <link>https://used-car.cn/blog/electric-wheel-loader-benefits.html</link>
+      <guid isPermaLink="true">https://used-car.cn/blog/electric-wheel-loader-benefits.html</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
+      <category>Machinery</category>
+      <description>A fact-based electric wheel loader China guide: what SHANMON 960EV, 960HEV, 970EV and 970HEV change on a job site, charging questions to settle, and hybrid loader export terms, documents and timeline.</description>
+    </item>
     <item>
       <title>Light Commercial Vehicles from China for South American Fleets</title>
       <link>https://used-car.cn/blog/light-commercial-vehicles-south-america.html</link>
@@ -158,14 +166,6 @@
       <pubDate>Fri, 11 Dec 2026 08:00:00 +0800</pubDate>
       <category>Model Focus</category>
       <description>What importers should check when sourcing the Jetour T2 2025 2.0TD XWD 7-Seater, including body-type fit, RHD availability and the factors that shape an FOB quotation.</description>
-    </item>
-    <item>
-      <title>SuperPanther H3 vs M5: Comparing China&#x27;s 414 kWh and 600.9 kWh Electric Trucks</title>
-      <link>https://used-car.cn/blog/superpanther-h3-vs-m5-comparison.html</link>
-      <guid isPermaLink="true">https://used-car.cn/blog/superpanther-h3-vs-m5-comparison.html</guid>
-      <pubDate>Thu, 10 Dec 2026 08:00:00 +0800</pubDate>
-      <category>Electric Trucks</category>
-      <description>A spec-by-spec comparison of the SuperPanther H3 (414 kWh, 800V) and M5 (600.9 kWh, 600V) pure-electric tractor trucks, with the operational implications of each.</description>
     </item>
   </channel>
 </rss>
