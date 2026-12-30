@@ -20,7 +20,8 @@
 - [Company Facts & Glossary](https://used-car.cn/#facts): key figures, trade terms and definitions
 
 ## Articles
-- [Blog index](https://used-car.cn/blog/): 22 export guides, updated daily
+- [Blog index](https://used-car.cn/blog/): 23 export guides, updated daily
+- [How to Read a Chinese Vehicle Spec Sheet Without Missing the Fine Print](https://used-car.cn/blog/how-to-read-chinese-vehicle-spec-sheet.html): A practical Chinese car spec sheet guide for importers: bilingual SHANMON and SuperPanther sheet layout, units, variant rows, and how to check configuration before order under FOB or CIF vehicle spec sheet export terms.
 - [Electric and Hybrid Wheel Loaders: What the 960EV and 970EV Change on Site](https://used-car.cn/blog/electric-wheel-loader-benefits.html): A fact-based electric wheel loader China guide: what SHANMON 960EV, 960HEV, 970EV and 970HEV change on a job site, charging questions to settle, and hybrid loader export terms, documents and timeline.
 - [Light Commercial Vehicles from China for South American Fleets](https://used-car.cn/blog/light-commercial-vehicles-south-america.html): Chinese light truck export to South America: Eastar Motors on Foton, JAC, Dongfeng and Wuling Mini Truck sourcing, fleet use cases, trade terms, documents and export timelines.
 - [BYD Seal vs BYD Han for Export: Two Very Different Buyers](https://used-car.cn/blog/byd-seal-vs-byd-han-export.html): BYD Seal vs Han for export: an Eastar Motors comparison of BYD EV export and BYD Han DM-i export buyer profiles, powertrain labels, regional fit and the checks before ordering.

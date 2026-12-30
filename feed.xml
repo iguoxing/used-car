@@ -5,8 +5,16 @@
     <link>https://used-car.cn/blog/</link>
     <description>Daily guides on importing Chinese vehicles, construction machinery and electric heavy trucks.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:58:55 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:08:15 +0800</lastBuildDate>
     <atom:link href="https://used-car.cn/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How to Read a Chinese Vehicle Spec Sheet Without Missing the Fine Print</title>
+      <link>https://used-car.cn/blog/how-to-read-chinese-vehicle-spec-sheet.html</link>
+      <guid isPermaLink="true">https://used-car.cn/blog/how-to-read-chinese-vehicle-spec-sheet.html</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0800</pubDate>
+      <category>Import Guide</category>
+      <description>A practical Chinese car spec sheet guide for importers: bilingual SHANMON and SuperPanther sheet layout, units, variant rows, and how to check configuration before order under FOB or CIF vehicle spec sheet export terms.</description>
+    </item>
     <item>
       <title>Electric and Hybrid Wheel Loaders: What the 960EV and 970EV Change on Site</title>
       <link>https://used-car.cn/blog/electric-wheel-loader-benefits.html</link>
@@ -158,14 +166,6 @@
       <pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate>
       <category>Trade &amp; Logistics</category>
       <description>A clear comparison of FOB and CIF for vehicle imports from China: where cost and risk transfer, which documents each term involves, and how first-time importers should choose.</description>
-    </item>
-    <item>
-      <title>Jetour T2 Export Guide: Specifications, Target Markets and What Dealers Should Know</title>
-      <link>https://used-car.cn/blog/jetour-t2-export-guide.html</link>
-      <guid isPermaLink="true">https://used-car.cn/blog/jetour-t2-export-guide.html</guid>
-      <pubDate>Fri, 11 Dec 2026 08:00:00 +0800</pubDate>
-      <category>Model Focus</category>
-      <description>What importers should check when sourcing the Jetour T2 2025 2.0TD XWD 7-Seater, including body-type fit, RHD availability and the factors that shape an FOB quotation.</description>
     </item>
   </channel>
 </rss>

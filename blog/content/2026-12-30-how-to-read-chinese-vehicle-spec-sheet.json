@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-30",
+  "slug": "how-to-read-chinese-vehicle-spec-sheet",
+  "title": "How to Read a Chinese Vehicle Spec Sheet Without Missing the Fine Print",
+  "category": "Import Guide",
+  "description": "A practical Chinese car spec sheet guide for importers: bilingual SHANMON and SuperPanther sheet layout, units, variant rows, and how to check configuration before order under FOB or CIF vehicle spec sheet export terms.",
+  "keywords": [
+    "Chinese car spec sheet",
+    "vehicle spec sheet export",
+    "check configuration before order",
+    "bilingual product spec sheet",
+    "SHANMON spec sheet"
+  ],
+  "reading_time": "8 min",
+  "intro": "Eastar Motors, based in Hangzhou, Zhejiang, publishes a full Chinese/English product spec sheet for every model it supplies. For a <strong>Chinese car spec sheet</strong> question, many sourcing errors are reading errors. A <strong>vehicle spec sheet export</strong> buyer needs to know which numbers are fixed, which rows describe a variant, and which items are settled when the order is confirmed. This guide covers the bilingual SHANMON and SuperPanther layout, units, configuration alternatives, and where to <strong>check configuration before order</strong>. Destination rules must be confirmed with the competent authorities in the destination country.",
+  "sections": [
+    {
+      "h2": "What the bilingual sheets cover",
+      "paras": [
+        "The site states that <strong>every model has a full Chinese/English product spec sheet</strong>. For SHANMON machinery from Shandong Weimeng Engineering Machinery, the index runs to 42 documents covering <strong>40 models in six groups</strong>: 16 wheel loaders (装载机), 8 backhoe loaders (挖掘装载机), 7 excavators (挖掘机), 6 telescopic handlers (伸缩臂叉装机), 2 skid steer loaders (滑移装载机) and 1 tractor (拖拉机). Codes are identifiers, not specifications.",
+        "SuperPanther (速豹科技) is a separate category: two pure-electric tractor trucks, the H3 and M5, whose published data is the densest in the catalog and where unit errors cost most."
+      ],
+      "table": {
+        "caption": "Published spec sheet facts",
+        "head": [
+          "Item",
+          "Published statement"
+        ],
+        "rows": [
+          [
+            "Coverage",
+            "Bilingual sheet for every model"
+          ],
+          [
+            "SHANMON index",
+            "42 sheets, 40 models, six groups"
+          ],
+          [
+            "Group counts",
+            "16 / 8 / 7 / 6 / 2 / 1"
+          ],
+          [
+            "SuperPanther",
+            "H3 and M5 tractor trucks"
+          ],
+          [
+            "Footer note",
+            "Manufacturers' sheets, for reference"
+          ],
+          [
+            "Configuration",
+            "Final configuration confirmed per order"
+          ]
+        ]
+      },
+      "bullets": []
+    },
+    {
+      "h2": "Read the units, then the conditions",
+      "paras": [
+        "The H3 sheet lists 414 kWh LFP (CATL), 800 V, 394 kW rated / 692 kW peak , dual-gun peak charging above 440 kW / 536 A, and SOC 20%-80% in &le;36 min. The M5 lists 600.9 kWh LFP (CALB), 600 V, 320 kW rated / 480 kW peak , triple-gun peak charging above 600 kW / 900 A, and SOC 20%-80% in &le;40 min.",
+        "Each number carries a condition. SOC 20%-80% is a state-of-charge window, not a full-charge time; rated and peak power are separate rows; kWh, V, kW, hp, A and min are different units. Dimensions are in mm, curb weight in kg, speed in km/h, gradeability in %, axle capacity in t and the panel in inches. Read label and unit together before quoting a figure.",
+        "The site's footer says data comes from manufacturers' sheets for reference, with <strong>final configuration confirmed per order</strong>. A sheet is not binding."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "Variant rows are where the fine print hides",
+      "paras": [
+        "Several rows are alternatives, not single values. H3 dimensions are 7245×2550×3310 mm flat roof, 3710 mm high roof or 3980 mm with deflector; curb weight 10120 kg standard or 10860 kg composite. M5 dimensions are 7475×2550×3050 mm flat roof, 3600 mm high roof or 3800 mm with deflector. Both list AEBS, forward collision warning, lane departure warning, cruise control, OTA and fleet management; the M5 adds a 12.5-inch LCD panel, the H3 an air-suspension driver seat and LED headlights. None is automatically included on every unit."
+      ],
+      "bullets": [
+        "Ask which roof and curb-weight variant applies",
+        "List cab and driver-assistance items in writing",
+        "Confirm interface, attachments and options per code",
+        "Tie figures to a code and sheet version"
+      ]
+    },
+    {
+      "h2": "A sheet is not a quotation or a compliance document",
+      "paras": [
+        "The eight hot-selling model cards say <strong>FOB Price on Request</strong>, ; no sheet line is a price. Eastar Motors quotes FOB or CIF, with door-to-door to select destinations; under FOB the buyer arranges shipping, under CIF delivery to the destination port includes shipping and insurance.",
+        "Compliance is a separate set: the MOFCOM export license (export authorization issued by China's Ministry of Commerce, required for vehicle export), third-party accident &amp; mileage inspection, commercial invoice, certificate of origin, bill of lading and cargo insurance. Verification checks the original VIN plate against the export certificate, the importer shares age and emissions rules for pre-checking. Import classification, registration and local standards must be confirmed with the competent authorities in the destination country."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "Where the checklist fits the sourcing range",
+      "paras": [
+        "Eastar Motors lists <strong>40+ Chinese brands</strong>, <strong>1000+ vehicles ready to ship, updated weekly</strong>, 8 hot-selling models, 4 body types and full-series auto parts, exporting to <strong>30+ countries</strong> across Africa, the Middle East, South America and Southeast Asia. Regional tags are sourcing patterns, not legality claims. The export cycle is <strong>15&ndash;20 working days</strong> (5&ndash;7 days pre-export compliance, 3&ndash;5 days customs clearance, 5&ndash;8 days port logistics with container loading and vessel booking); inventory is market-ready within <strong>4&ndash;6 weeks of arrival</strong>. Reading the sheet first avoids re-confirming configuration mid-process."
+      ],
+      "bullets": []
+    }
+  ],
+  "takeaways": [
+    "Every model has a Chinese/English sheet; SHANMON: 42 documents, 40 models, six groups.",
+    "Read unit and condition together: SOC 20%-80% is a window; rated and peak power are separate rows.",
+    "H3: 414 kWh / 800 V / 692 kW peak / &le;36 min; M5: 600.9 kWh / 600 V / 480 kW peak / &le;40 min.",
+    "Roof, curb-weight and cab rows are alternatives; final configuration is confirmed per order.",
+    "Spec sheets are not quotations or certificates; confirm destination rules with the competent authorities in the destination country."
+  ],
+  "faq": [
+    {
+      "q": "Are Chinese/English sheets available for every model?",
+      "a": "Yes. Every model has a full Chinese/English sheet; SHANMON has a 42-document index for 40 models, plus published H3/M5 truck data. Request by exact code so configuration is confirmed per order."
+    },
+    {
+      "q": "Does the H3 &le;36 min figure mean a full charge?",
+      "a": "No. It is SOC 20%-80% charging time; the M5 is &le;40 min on the same basis. A state-of-charge window, not a full-charge time."
+    },
+    {
+      "q": "Can spec sheet numbers be quoted as guaranteed configuration?",
+      "a": "No. Data is from manufacturers' sheets for reference; final configuration is confirmed per order. Variant rows such as roof height and curb weight must be fixed in the order."
+    },
+    {
+      "q": "What else is needed besides the spec sheet?",
+      "a": "An FOB or CIF quotation, MOFCOM export license, third-party inspection, commercial invoice, COO, bill of lading and cargo insurance, within 15-20 working days; confirm destination rules with the competent authorities in the destination country."
+    }
+  ],
+  "cta": "Send us the exact model codes and destination; we will attach the Chinese/English spec sheets, mark the variant rows that apply, and quote FOB or CIF with configuration confirmed per order."
+}
