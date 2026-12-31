@@ -5,8 +5,16 @@
     <link>https://used-car.cn/blog/</link>
     <description>Daily guides on importing Chinese vehicles, construction machinery and electric heavy trucks.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:08:15 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:25:47 +0800</lastBuildDate>
     <atom:link href="https://used-car.cn/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cargo Insurance for Vehicle Imports: What FOB and CIF Actually Cover</title>
+      <link>https://used-car.cn/blog/shipping-insurance-vehicle-imports.html</link>
+      <guid isPermaLink="true">https://used-car.cn/blog/shipping-insurance-vehicle-imports.html</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <category>Trade &amp; Logistics</category>
+      <description>Cargo insurance car import explained: what CIF vehicle shipping insurance and FOB buyer risk mean on used-car.cn, which China vehicle export documents to keep, and how importers reduce claim disputes when shipping Chinese vehicles.</description>
+    </item>
     <item>
       <title>How to Read a Chinese Vehicle Spec Sheet Without Missing the Fine Print</title>
       <link>https://used-car.cn/blog/how-to-read-chinese-vehicle-spec-sheet.html</link>
@@ -158,14 +166,6 @@
       <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
       <category>Compliance</category>
       <description>A pre-export compliance checklist for car import regulations in Africa: how vehicle import age limits, emissions requirements and inspection rules vary by country, and why used car import rules must be confirmed with destination-country authorities.</description>
-    </item>
-    <item>
-      <title>FOB vs CIF When Importing Chinese Vehicles: Which Trade Term Costs Less?</title>
-      <link>https://used-car.cn/blog/fob-vs-cif-china-car-import.html</link>
-      <guid isPermaLink="true">https://used-car.cn/blog/fob-vs-cif-china-car-import.html</guid>
-      <pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate>
-      <category>Trade &amp; Logistics</category>
-      <description>A clear comparison of FOB and CIF for vehicle imports from China: where cost and risk transfer, which documents each term involves, and how first-time importers should choose.</description>
     </item>
   </channel>
 </rss>
