@@ -5,8 +5,16 @@
     <link>https://used-car.cn/blog/</link>
     <description>Daily guides on importing Chinese vehicles, construction machinery and electric heavy trucks.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 13:25:47 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:08:08 +0800</lastBuildDate>
     <atom:link href="https://used-car.cn/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Chinese SUV Export Comparison: Jetour, Haval, Geely and Chery</title>
+      <link>https://used-car.cn/blog/chinese-suv-export-comparison.html</link>
+      <guid isPermaLink="true">https://used-car.cn/blog/chinese-suv-export-comparison.html</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <category>Model Focus</category>
+      <description>A Chinese SUV export comparison from Eastar Motors: Jetour T2 and X90 PRO, Geely Monjaro export, Haval H6 export and Chery Tiggo 8 PRO, with labels, buyer fit, trade terms and pre-order checks.</description>
+    </item>
     <item>
       <title>Cargo Insurance for Vehicle Imports: What FOB and CIF Actually Cover</title>
       <link>https://used-car.cn/blog/shipping-insurance-vehicle-imports.html</link>
@@ -158,14 +166,6 @@
       <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
       <category>Import Guide</category>
       <description>A practical four-step workflow for dealers importing used and new Chinese vehicles, from compliance verification and third-party inspection to FOB/CIF shipping and market-ready inventory.</description>
-    </item>
-    <item>
-      <title>Vehicle Import Age Limits in Key African Markets: What Chinese Exporters Must Check</title>
-      <link>https://used-car.cn/blog/china-vehicle-import-age-limits-africa.html</link>
-      <guid isPermaLink="true">https://used-car.cn/blog/china-vehicle-import-age-limits-africa.html</guid>
-      <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
-      <category>Compliance</category>
-      <description>A pre-export compliance checklist for car import regulations in Africa: how vehicle import age limits, emissions requirements and inspection rules vary by country, and why used car import rules must be confirmed with destination-country authorities.</description>
     </item>
   </channel>
 </rss>
