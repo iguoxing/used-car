@@ -1,0 +1,102 @@
+{
+ "date": "2027-01-02",
+ "slug": "superpanther-h3-charging-explained",
+ "category": "Electric Trucks",
+ "title": "800V, 414 kWh, 36 Minutes: Understanding the SuperPanther H3 Charging Spec",
+ "description": "What the SuperPanther H3 charging spec actually says: 414 kWh, 800V, dual-gun >440 kW, 536 A and SOC 20-80% in <=36 min, plus the depot infrastructure questions importers must resolve.",
+ "keywords": [
+  "SuperPanther H3 charging",
+  "800V electric truck",
+  "414 kWh tractor truck",
+  "dual-gun charging"
+ ],
+ "reading_time": "8 min",
+ "intro": "Eastar Motors lists the <strong>SuperPanther H3 (速豹黑金刚 H3)</strong> as one of two pure-electric tractor trucks alongside the M5. For importers and fleet buyers, its charging figures are the most quoted lines on the spec sheet: <strong>800 V, 414 kWh, dual-gun charging above 440 kW, 536 A maximum current, and SOC 20&ndash;80% in &le;36 minutes</strong>. This guide decodes each number and turns them into depot questions to resolve before an order. Figures here are manufacturer spec-sheet values reproduced on the Eastar Motors site; final configuration is confirmed per order.",
+ "sections": [
+  {
+   "h2": "The published charging rows",
+   "paras": [
+    "The H3 is a 414 kWh LFP battery truck on an 800 V platform with 394 kW rated and 692 kW peak installed power. None of the charging rows is a charger specification: they describe the truck's intake capability, not the equipment to install."
+   ],
+   "table": {
+    "caption": "SuperPanther H3 charging-related spec sheet values",
+    "head": ["Parameter", "Published value"],
+    "rows": [
+     ["Battery", "414 kWh LFP (CATL)"],
+     ["Voltage platform", "800 V"],
+     ["Rated / peak power", "394 / 692 kW"],
+     ["Peak charging", "&gt; 440 kW, dual gun"],
+     ["Max charging current", "536 A"],
+     ["SOC 20&ndash;80%", "&le; 36 min"]
+    ]
+   }
+  },
+  {
+   "h2": "How to read the four numbers",
+   "paras": [
+    "414 kWh says how much the pack holds; it says nothing about consumption per kilometre or stop frequency, which the sheet does not quantify. The 800 V platform is the voltage architecture of the truck's high-voltage system. It explains why current stays at 536 A while power exceeds 440 kW, and is a truck-side characteristic, not a charger standard for the destination market."
+   ],
+   "bullets": [
+    "414 kWh LFP (CATL): pack size from the manufacturer spec sheet, not a range claim.",
+    "800 V: the truck's voltage platform; it does not define the local connector or charging standard.",
+    "&gt; 440 kW dual gun, 536 A max: peak intake the truck can accept, not a continuous rate.",
+    "&le; 36 min: measured for SOC 20&ndash;80% only.",
+    "Rated 394 kW / peak 692 kW: installed drive power, a separate row from charging power."
+   ]
+  },
+  {
+   "h2": "Why 36 minutes is a window, not a turnaround time",
+   "paras": [
+    "The &le;36 min row is tied to a state-of-charge window from 20% to 80%. It is not a 0&ndash;100% charge time, and not a promise about bay occupancy. Behaviour outside that window is not published; any full-charge figure must come from the manufacturer.",
+    "Peak values describe a ceiling. The &gt;440 kW and 536 A figures are peak capability under conditions the sheet does not spell out; site conditions affect service behaviour. Eastar Motors publishes no charger model, connector type, electricity tariff or station cost."
+   ]
+  },
+  {
+   "h2": "Depot questions to settle before an order",
+   "paras": [
+    "Because published data stops at the truck, the practical work is a checklist for the buyer's own site and suppliers. Eastar Motors publishes no depot infrastructure or grid connection figures, and no equipment rating is implied here."
+   ],
+   "bullets": [
+    "Grid capacity: what the local network operator can supply at the depot.",
+    "Charging equipment: which dual-gun equipment, connector and protocol matches the ordered H3, confirmed with the manufacturer and charger supplier.",
+    "Power sharing: how many trucks charge at once, and whether simultaneous sessions reduce power per bay.",
+    "Operating window: whether SOC 20&ndash;80% fits route schedules and dwell times.",
+    "Thermal conditions: the sheet lists integrated thermal management with a three-source heat pump; site climate still needs checking.",
+    "Rules and approvals: electrical, connector, metering and installation requirements must be confirmed with the competent authorities in the destination country and the local network operator."
+   ]
+  },
+  {
+   "h2": "Where the H3 fits in the export process",
+   "paras": [
+    "The H3 is one of two SuperPanther pure-electric heavy trucks; the M5 is a separate 600.9 kWh, 600 V, 480 kW peak model with &le;40 min for SOC 20&ndash;80% and triple-gun charging above 600 kW. Eastar Motors also lists 40 SHANMON machinery models, a different category with its own Chinese/English spec sheets. H3 charging figures must not be carried over.",
+    "On the trade side, Eastar Motors is a Hangzhou / Zhejiang-based exporter with 40+ Chinese brands and 1000+ ready-to-ship vehicles updated weekly, serving 30+ countries across Africa, the Middle East, South America and Southeast Asia. Export handling covers the MOFCOM export licence, third-party accident and mileage inspection, commercial invoice, COO, bill of lading and cargo insurance, under FOB or CIF with door-to-door for some destinations. Stated lead time is 15&ndash;20 working days; inventory becomes market-ready 4&ndash;6 weeks after arrival. Destination charging infrastructure remains the buyer's planning item."
+   ]
+  }
+ ],
+ "takeaways": [
+  "Published H3 figures: 414 kWh LFP, 800 V, &gt;440 kW dual-gun peak, 536 A max current, &le;36 min for SOC 20&ndash;80%.",
+  "&le;36 min is a state-of-charge window, not a full-charge or bay-occupancy guarantee.",
+  "Peak charging power is an intake ceiling; the site's rate depends on equipment and grid not stated on the sheet.",
+  "No charger model, connector standard or depot rating is published by Eastar Motors; confirm these with the manufacturer and local network operator.",
+  "Electrical, connector and registration rules must be confirmed with the competent authorities in the destination country."
+ ],
+ "faq": [
+  {
+   "q": "Is 36 minutes the time for a full charge of the SuperPanther H3?",
+   "a": "No. The &le;36 min row is for SOC 20&ndash;80%. The sheet gives no 0&ndash;100% figure; request it from the manufacturer for the ordered configuration."
+  },
+  {
+   "q": "Does the 800 V platform mean the H3 works with any charger?",
+   "a": "No claim of universal compatibility is made. Connector type, protocol and equipment matching must be confirmed with the manufacturer and charger supplier; local rules must be confirmed with the competent authorities in the destination country."
+  },
+  {
+   "q": "What depot power rating does the H3 require?",
+   "a": "Eastar Motors publishes the truck's peak charging capability (&gt;440 kW, 536 A), not a depot or grid requirement. Site capacity is a question for the buyer's local network operator and charging-equipment supplier."
+  },
+  {
+   "q": "How does the H3 compare with the M5 on charging?",
+   "a": "The M5 is a separate 600.9 kWh, 600 V model with triple-gun peak charging above 600 kW, 900 A max current and &le;40 min for SOC 20&ndash;80%. Both are pure-electric tractor trucks."
+  }
+ ],
+ "cta": "Need the H3 spec sheet, the M5 comparison or a quotation? Contact Eastar Motors for FOB/CIF pricing, model availability and the full catalog."
+}

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>800V, 414 kWh, 36 Minutes: Understanding the SuperPanther H3 Charging Spec | Eastar Motors</title>
+    <meta name="description" content="What the SuperPanther H3 charging spec actually says: 414 kWh, 800V, dual-gun &gt;440 kW, 536 A and SOC 20-80% in &lt;=36 min, plus the depot infrastructure questions importers must resolve.">
+    <meta name="keywords" content="SuperPanther H3 charging, 800V electric truck, 414 kWh tractor truck, dual-gun charging">
+    <meta name="author" content="Eastar Motors">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <link rel="canonical" href="https://used-car.cn/blog/superpanther-h3-charging-explained.html">
+    <link rel="alternate" hreflang="x-default" href="https://used-car.cn/blog/superpanther-h3-charging-explained.html">
+    <link rel="alternate" type="application/rss+xml" title="Eastar Motors Blog" href="https://used-car.cn/feed.xml">
+    <link rel="icon" type="image/x-icon" href="../assets/favicon.ico">
+    <meta name="theme-color" content="#dc2626">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Eastar Motors">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="800V, 414 kWh, 36 Minutes: Understanding the SuperPanther H3 Charging Spec">
+    <meta property="og:description" content="What the SuperPanther H3 charging spec actually says: 414 kWh, 800V, dual-gun &gt;440 kW, 536 A and SOC 20-80% in &lt;=36 min, plus the depot infrastructure questions importers must resolve.">
+    <meta property="og:url" content="https://used-car.cn/blog/superpanther-h3-charging-explained.html">
+    <meta property="og:image" content="https://used-car.cn/assets/hero-port.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="800V, 414 kWh, 36 Minutes: Understanding the SuperPanther H3 Charging Spec">
+    <meta name="twitter:description" content="What the SuperPanther H3 charging spec actually says: 414 kWh, 800V, dual-gun &gt;440 kW, 536 A and SOC 20-80% in &lt;=36 min, plus the depot infrastructure questions importers must resolve.">
+    <meta name="twitter:image" content="https://used-car.cn/assets/hero-port.jpg">
+    <meta property="article:published_time" content="2027-01-02">
+    <style>
+        :root {
+            --primary: #e11d48; --primary-dark: #be123c; --primary-light: #fb7185;
+            --dark: #0b1426; --dark-2: #111d33; --dark-3: #1a2942;
+            --gray: #64748b; --gray-light: #e2e8f0; --white: #ffffff;
+            --gold: #f59e0b; --green: #10b981; --blue: #3b82f6;
+            --max-width: 1200px;
+        }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+               color: var(--dark); background: #fff; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+        a { color: var(--primary-dark); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .container { max-width: var(--max-width); margin: 0 auto; padding: 0 24px; }
+        header { position: sticky; top: 0; z-index: 100; background: rgba(11,20,38,0.97); backdrop-filter: blur(12px); }
+        .nav-inner { display:flex; align-items:center; justify-content:space-between; height:70px; }
+        .logo { display:flex; align-items:center; gap:12px; color:#fff; }
+        .logo-icon { width:36px; height:36px; background:var(--primary); border-radius:9px; display:flex;
+                     align-items:center; justify-content:center; font-weight:900; font-size:1.15rem; }
+        .logo-text { font-size:1.2rem; font-weight:800; letter-spacing:0.3px; }
+        .logo-text span { color:var(--primary-light); }
+        nav ul { display:flex; gap:24px; list-style:none; align-items:center; }
+        nav ul a { color:rgba(255,255,255,0.8); font-size:0.9rem; font-weight:500; }
+        nav ul a:hover, nav ul a.active { color:#fff; text-decoration:none; }
+        .nav-cta { background:var(--primary)!important; color:#fff!important; padding:9px 18px; border-radius:7px; font-weight:700!important; }
+        .btn-primary { display:inline-flex; align-items:center; gap:8px; background:var(--primary); color:#fff;
+                      padding:13px 26px; border-radius:8px; font-weight:700; font-size:0.94rem; }
+        .btn-primary:hover { background:var(--primary-dark); color:#fff; text-decoration:none; transform:translateY(-2px); }
+        .hero-band { background:linear-gradient(135deg,var(--dark) 0%,var(--dark-3) 100%); color:#fff; padding:52px 0 46px; }
+        .hero-band h1 { font-size:2.5rem; line-height:1.25; font-weight:800; letter-spacing:-0.6px; max-width:900px; }
+        .hero-band .lead { color:rgba(255,255,255,0.72); font-size:1.05rem; margin-top:16px; max-width:820px; }
+        .crumbs { font-size:0.82rem; color:rgba(255,255,255,0.55); margin-bottom:20px; }
+        .crumbs a { color:rgba(255,255,255,0.8); }
+        .post-meta { display:flex; flex-wrap:wrap; gap:14px; align-items:center; margin-top:22px; font-size:0.84rem;
+                     color:rgba(255,255,255,0.7); }
+        .post-meta .cat { background:var(--primary); color:#fff; padding:4px 11px; border-radius:20px; font-weight:700; }
+        .layout { display:grid; grid-template-columns:minmax(0,1fr) 280px; gap:56px; padding:56px 0 80px; align-items:start; }
+        article { max-width:760px; }
+        article h2 { font-size:1.65rem; font-weight:800; letter-spacing:-0.4px; margin:44px 0 14px;
+                     padding-top:8px; border-top:1px solid #eef2f7; line-height:1.3; }
+        article h2:first-of-type { border-top:none; margin-top:0; }
+        article h3 { font-size:1.2rem; font-weight:700; margin:28px 0 10px; }
+        article p { color:#334155; font-size:1.02rem; margin-bottom:16px; }
+        article ul, article ol { margin:0 0 18px 22px; color:#334155; }
+        article li { margin-bottom:8px; }
+        article strong { color:var(--dark); }
+        .intro { font-size:1.12rem!important; color:#475569!important; border-left:4px solid var(--primary);
+                 padding:4px 0 4px 20px; margin-bottom:32px!important; }
+        .toc { background:#f8fafc; border:1px solid #eef2f7; border-radius:12px; padding:20px 24px; margin:0 0 34px; }
+        .toc strong { display:block; font-size:0.82rem; text-transform:uppercase; letter-spacing:1px;
+                      color:var(--gray); margin-bottom:10px; }
+        .toc ol { margin:0 0 0 18px; font-size:0.9rem; }
+        .toc li { margin-bottom:5px; }
+        .toc a { color:#334155; }
+        .spec-table { width:100%; border-collapse:collapse; margin:18px 0 24px; font-size:0.9rem; }
+        .spec-table caption { text-align:left; font-weight:700; color:var(--gray); font-size:0.82rem; padding-bottom:8px; }
+        .spec-table th, .spec-table td { border-bottom:1px solid #eef2f7; padding:10px 12px; text-align:left; vertical-align:top; }
+        .spec-table th { background:#f8fafc; color:var(--dark); font-weight:700; }
+        .spec-table td { color:#475569; }
+        .takeaways { background:linear-gradient(135deg,#fff1f2,#fff); border:1px solid #fecdd3;
+                     border-radius:14px; padding:24px 26px; margin:38px 0; }
+        .takeaways h2 { border:none; margin:0 0 12px; font-size:1.25rem; padding:0; }
+        .takeaways ul { margin:0 0 0 20px; }
+        .takeaways li { color:#334155; }
+        .faq-list { margin:26px 0 20px; }
+        .faq-item { border-bottom:1px solid #eef2f7; padding:14px 0; }
+        .faq-item h3 { margin:0 0 6px; font-size:1.02rem; }
+        .faq-item p { margin:0; font-size:0.94rem; color:var(--gray); }
+        .cta-box { background:var(--dark); color:#fff; border-radius:16px; padding:32px; margin-top:46px; text-align:center; }
+        .cta-box h2 { border:none; color:#fff; margin:0 0 10px; font-size:1.5rem; padding:0; }
+        .cta-box p { color:rgba(255,255,255,0.72); margin-bottom:20px; }
+        .cta-box .btn-primary { margin:0 6px; }
+        aside { position:sticky; top:96px; }
+        .side-box { background:#f8fafc; border:1px solid #eef2f7; border-radius:12px; padding:20px; margin-bottom:22px; }
+        .side-box h4 { font-size:0.8rem; text-transform:uppercase; letter-spacing:1px; color:var(--gray); margin-bottom:12px; }
+        .side-box ul { list-style:none; margin:0; }
+        .side-box li { margin-bottom:12px; font-size:0.88rem; line-height:1.45; }
+        .side-box a { color:var(--dark); font-weight:600; }
+        .side-box a:hover { color:var(--primary); }
+        .side-box .date { display:block; color:var(--gray); font-size:0.76rem; font-weight:400; }
+        .side-facts { font-size:0.86rem; color:#475569; }
+        .side-facts div { padding:7px 0; border-bottom:1px solid #eef2f7; }
+        .side-facts div:last-child { border:none; }
+        .related { background:#f8fafc; padding:56px 0; }
+        .related h2 { text-align:center; font-size:1.8rem; font-weight:800; margin-bottom:26px; }
+        .related-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+        .related-card { background:#fff; border:1px solid #eef2f7; border-radius:12px; padding:20px; display:flex; flex-direction:column; }
+        .related-card .cat { color:var(--primary); font-size:0.72rem; font-weight:800; text-transform:uppercase; letter-spacing:1px; }
+        .related-card h3 { font-size:1rem; margin:8px 0; line-height:1.4; }
+        .related-card h3 a { color:var(--dark); }
+        .related-card p { color:var(--gray); font-size:0.84rem; flex:1; }
+        footer { background:var(--dark); color:rgba(255,255,255,0.6); padding:36px 0; font-size:0.86rem; }
+        footer a { color:rgba(255,255,255,0.8); }
+        .footer-inner { display:flex; justify-content:space-between; flex-wrap:wrap; gap:14px; }
+        /* Index page */
+        .index-hero { background:linear-gradient(135deg,var(--dark) 0%,var(--dark-3) 100%); color:#fff; padding:64px 0 56px; }
+        .index-hero h1 { font-size:2.6rem; font-weight:800; letter-spacing:-0.6px; }
+        .index-hero p { color:rgba(255,255,255,0.7); font-size:1.08rem; margin-top:12px; max-width:700px; }
+        .filter-bar { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin:36px 0 8px; }
+        .filter-btn { border:1px solid #e2e8f0; background:#fff; color:#475569; border-radius:20px;
+                     padding:8px 16px; font-size:0.85rem; font-weight:600; cursor:pointer; font-family:inherit; }
+        .filter-btn.active, .filter-btn:hover { background:var(--primary); border-color:var(--primary); color:#fff; }
+        .post-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; padding:36px 0 80px; }
+        .post-card { border:1px solid #eef2f7; border-radius:14px; overflow:hidden; background:#fff;
+                    display:flex; flex-direction:column; transition:all .25s; }
+        .post-card:hover { transform:translateY(-5px); box-shadow:0 16px 40px rgba(11,20,38,0.1); text-decoration:none; }
+        .post-card-top { background:linear-gradient(135deg,var(--dark),var(--dark-3)); color:#fff; padding:22px; min-height:112px; }
+        .post-card-top .cat { color:var(--primary-light); font-size:0.7rem; font-weight:800; text-transform:uppercase; letter-spacing:1.2px; }
+        .post-card-top h2 { font-size:1.12rem; line-height:1.4; margin-top:9px; font-weight:700; }
+        .post-card-body { padding:20px; display:flex; flex-direction:column; flex:1; }
+        .post-card-body p { color:var(--gray); font-size:0.88rem; line-height:1.55; flex:1; }
+        .post-card-foot { display:flex; justify-content:space-between; color:#94a3b8; font-size:0.76rem; margin-top:16px; }
+        /* Homepage blog strip */
+        .blog-strip { padding:90px 0; background:#fff; }
+        .blog-strip .section-title { text-align:center; margin-bottom:16px; }
+        .blog-strip .section-title h2 { font-size:2.4rem; font-weight:800; letter-spacing:-0.5px; }
+        .blog-strip .section-title p { color:var(--gray); font-size:1.1rem; margin-top:10px; }
+        .blog-strip .section-tag { display:inline-block; background:rgba(225,29,72,0.1); color:var(--primary);
+            font-size:0.75rem; font-weight:800; letter-spacing:2px; text-transform:uppercase; padding:7px 16px; border-radius:20px; margin-bottom:14px; }
+        .blog-strip-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:40px; }
+        .blog-strip-card { border:1px solid #eef2f7; border-radius:14px; padding:22px; display:flex; flex-direction:column; transition:all .25s; }
+        .blog-strip-card:hover { transform:translateY(-5px); box-shadow:0 16px 40px rgba(11,20,38,0.1); border-color:transparent; }
+        .blog-strip-card .cat { color:var(--primary); font-size:0.7rem; font-weight:800; text-transform:uppercase; letter-spacing:1.2px; }
+        .blog-strip-card h3 { font-size:1.06rem; line-height:1.4; margin:10px 0; }
+        .blog-strip-card h3 a { color:var(--dark); }
+        .blog-strip-card h3 a:hover { color:var(--primary); }
+        .blog-strip-card p { color:var(--gray); font-size:0.86rem; line-height:1.55; flex:1; }
+        .blog-strip-card .meta { color:#94a3b8; font-size:0.76rem; margin-top:14px; }
+        @media (max-width:1000px) {
+            .layout { grid-template-columns:1fr; gap:0; } aside { position:static; display:none; }
+            .post-grid, .related-grid, .blog-strip-grid { grid-template-columns:repeat(2,1fr); }
+        }
+        @media (max-width:640px) {
+            nav ul { gap:14px; } nav ul li:not(.nav-cta-li) { display:none; }
+            .hero-band h1, .index-hero h1 { font-size:1.9rem; }
+            .post-grid, .related-grid, .blog-strip-grid { grid-template-columns:1fr; }
+            .spec-table { font-size:0.82rem; }
+        }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://used-car.cn/blog/superpanther-h3-charging-explained.html#article",
+      "headline": "800V, 414 kWh, 36 Minutes: Understanding the SuperPanther H3 Charging Spec",
+      "description": "What the SuperPanther H3 charging spec actually says: 414 kWh, 800V, dual-gun >440 kW, 536 A and SOC 20-80% in <=36 min, plus the depot infrastructure questions importers must resolve.",
+      "datePublished": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "inLanguage": "en",
+      "articleSection": "Electric Trucks",
+      "keywords": "SuperPanther H3 charging, 800V electric truck, 414 kWh tractor truck, dual-gun charging",
+      "wordCount": 995,
+      "author": {
+        "@type": "Organization",
+        "@id": "https://used-car.cn/#organization",
+        "name": "Eastar Motors",
+        "url": "https://used-car.cn/"
+      },
+      "publisher": {
+        "@id": "https://used-car.cn/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://used-car.cn/blog/superpanther-h3-charging-explained.html"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://used-car.cn/assets/hero-port.jpg"
+      },
+      "url": "https://used-car.cn/blog/superpanther-h3-charging-explained.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://used-car.cn/blog/superpanther-h3-charging-explained.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://used-car.cn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://used-car.cn/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "800V, 414 kWh, 36 Minutes: Understanding the SuperPanther H3 Charging Spec",
+          "item": "https://used-car.cn/blog/superpanther-h3-charging-explained.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://used-car.cn/blog/superpanther-h3-charging-explained.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is 36 minutes the time for a full charge of the SuperPanther H3?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The &le;36 min row is for SOC 20&ndash;80%. The sheet gives no 0&ndash;100% figure; request it from the manufacturer for the ordered configuration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the 800 V platform mean the H3 works with any charger?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No claim of universal compatibility is made. Connector type, protocol and equipment matching must be confirmed with the manufacturer and charger supplier; local rules must be confirmed with the competent authorities in the destination country."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What depot power rating does the H3 require?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Eastar Motors publishes the truck's peak charging capability (&gt;440 kW, 536 A), not a depot or grid requirement. Site capacity is a question for the buyer's local network operator and charging-equipment supplier."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the H3 compare with the M5 on charging?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The M5 is a separate 600.9 kWh, 600 V model with triple-gun peak charging above 600 kW, 900 A max current and &le;40 min for SOC 20&ndash;80%. Both are pure-electric tractor trucks."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+</head>
+<body>
+<header>
+    <div class="container nav-inner">
+        <a href="../index.html" class="logo"><span class="logo-icon">E</span><span class="logo-text">Eastar <span>Motors</span></span></a>
+        <nav><ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../index.html#models">Models</a></li>
+            <li><a href="../index.html#machinery">Machinery</a></li>
+            <li><a href="index.html" class="active">Blog</a></li>
+            <li><a href="../index.html#contact" class="nav-cta">Get a Quote</a></li>
+        </ul></nav>
+    </div>
+</header>
+<div class="hero-band">
+  <div class="container">
+    <div class="crumbs"><a href="../index.html">Home</a> &rsaquo; <a href="index.html">Blog</a> &rsaquo; Electric Trucks</div>
+    <h1>800V, 414 kWh, 36 Minutes: Understanding the SuperPanther H3 Charging Spec</h1>
+    <p class="lead">What the SuperPanther H3 charging spec actually says: 414 kWh, 800V, dual-gun &gt;440 kW, 536 A and SOC 20-80% in &lt;=36 min, plus the depot infrastructure questions importers must resolve.</p>
+    <div class="post-meta"><span class="cat">Electric Trucks</span>
+      <span>Published January 02, 2027</span><span>&middot;</span>
+      <span>8 min read</span><span>&middot;</span>
+      <span>By Eastar Motors</span></div>
+  </div>
+</div>
+<div class="container layout">
+    <article>
+        <p class="intro">Eastar Motors lists the <strong>SuperPanther H3 (速豹黑金刚 H3)</strong> as one of two pure-electric tractor trucks alongside the M5. For importers and fleet buyers, its charging figures are the most quoted lines on the spec sheet: <strong>800 V, 414 kWh, dual-gun charging above 440 kW, 536 A maximum current, and SOC 20–80% in ≤36 minutes</strong>. This guide decodes each number and turns them into depot questions to resolve before an order. Figures here are manufacturer spec-sheet values reproduced on the Eastar Motors site; final configuration is confirmed per order.</p>
+        <div class="toc"><strong>On this page</strong><ol><li><a href="#s1">The published charging rows</a></li><li><a href="#s2">How to read the four numbers</a></li><li><a href="#s3">Why 36 minutes is a window, not a turnaround time</a></li><li><a href="#s4">Depot questions to settle before an order</a></li><li><a href="#s5">Where the H3 fits in the export process</a></li></ol></div>
+        <h2 id="s1">The published charging rows</h2>
+        <p>The H3 is a 414 kWh LFP battery truck on an 800 V platform with 394 kW rated and 692 kW peak installed power. None of the charging rows is a charger specification: they describe the truck&#x27;s intake capability, not the equipment to install.</p>
+        <table class="spec-table">
+          <caption>SuperPanther H3 charging-related spec sheet values</caption>
+          <thead><tr><th>Parameter</th><th>Published value</th></tr></thead>
+          <tbody><tr><td>Battery</td><td>414 kWh LFP (CATL)</td></tr><tr><td>Voltage platform</td><td>800 V</td></tr><tr><td>Rated / peak power</td><td>394 / 692 kW</td></tr><tr><td>Peak charging</td><td>&gt; 440 kW, dual gun</td></tr><tr><td>Max charging current</td><td>536 A</td></tr><tr><td>SOC 20–80%</td><td>≤ 36 min</td></tr></tbody>
+        </table>
+        <h2 id="s2">How to read the four numbers</h2>
+        <p>414 kWh says how much the pack holds; it says nothing about consumption per kilometre or stop frequency, which the sheet does not quantify. The 800 V platform is the voltage architecture of the truck&#x27;s high-voltage system. It explains why current stays at 536 A while power exceeds 440 kW, and is a truck-side characteristic, not a charger standard for the destination market.</p>
+        <ul><li>414 kWh LFP (CATL): pack size from the manufacturer spec sheet, not a range claim.</li><li>800 V: the truck&#x27;s voltage platform; it does not define the local connector or charging standard.</li><li>&gt; 440 kW dual gun, 536 A max: peak intake the truck can accept, not a continuous rate.</li><li>≤ 36 min: measured for SOC 20–80% only.</li><li>Rated 394 kW / peak 692 kW: installed drive power, a separate row from charging power.</li></ul>
+        <h2 id="s3">Why 36 minutes is a window, not a turnaround time</h2>
+        <p>The ≤36 min row is tied to a state-of-charge window from 20% to 80%. It is not a 0–100% charge time, and not a promise about bay occupancy. Behaviour outside that window is not published; any full-charge figure must come from the manufacturer.</p>
+        <p>Peak values describe a ceiling. The &gt;440 kW and 536 A figures are peak capability under conditions the sheet does not spell out; site conditions affect service behaviour. Eastar Motors publishes no charger model, connector type, electricity tariff or station cost.</p>
+        <h2 id="s4">Depot questions to settle before an order</h2>
+        <p>Because published data stops at the truck, the practical work is a checklist for the buyer&#x27;s own site and suppliers. Eastar Motors publishes no depot infrastructure or grid connection figures, and no equipment rating is implied here.</p>
+        <ul><li>Grid capacity: what the local network operator can supply at the depot.</li><li>Charging equipment: which dual-gun equipment, connector and protocol matches the ordered H3, confirmed with the manufacturer and charger supplier.</li><li>Power sharing: how many trucks charge at once, and whether simultaneous sessions reduce power per bay.</li><li>Operating window: whether SOC 20–80% fits route schedules and dwell times.</li><li>Thermal conditions: the sheet lists integrated thermal management with a three-source heat pump; site climate still needs checking.</li><li>Rules and approvals: electrical, connector, metering and installation requirements must be confirmed with the competent authorities in the destination country and the local network operator.</li></ul>
+        <h2 id="s5">Where the H3 fits in the export process</h2>
+        <p>The H3 is one of two SuperPanther pure-electric heavy trucks; the M5 is a separate 600.9 kWh, 600 V, 480 kW peak model with ≤40 min for SOC 20–80% and triple-gun charging above 600 kW. Eastar Motors also lists 40 SHANMON machinery models, a different category with its own Chinese/English spec sheets. H3 charging figures must not be carried over.</p>
+        <p>On the trade side, Eastar Motors is a Hangzhou / Zhejiang-based exporter with 40+ Chinese brands and 1000+ ready-to-ship vehicles updated weekly, serving 30+ countries across Africa, the Middle East, South America and Southeast Asia. Export handling covers the MOFCOM export licence, third-party accident and mileage inspection, commercial invoice, COO, bill of lading and cargo insurance, under FOB or CIF with door-to-door for some destinations. Stated lead time is 15–20 working days; inventory becomes market-ready 4–6 weeks after arrival. Destination charging infrastructure remains the buyer&#x27;s planning item.</p>
+        <div class="takeaways"><h2>Key Takeaways</h2><ul><li>Published H3 figures: 414 kWh LFP, 800 V, &gt;440 kW dual-gun peak, 536 A max current, ≤36 min for SOC 20–80%.</li><li>≤36 min is a state-of-charge window, not a full-charge or bay-occupancy guarantee.</li><li>Peak charging power is an intake ceiling; the site&#x27;s rate depends on equipment and grid not stated on the sheet.</li><li>No charger model, connector standard or depot rating is published by Eastar Motors; confirm these with the manufacturer and local network operator.</li><li>Electrical, connector and registration rules must be confirmed with the competent authorities in the destination country.</li></ul></div>
+        <h2 id="faq">Frequently Asked Questions</h2>
+        <div class="faq-list"><div class="faq-item"><h3>Is 36 minutes the time for a full charge of the SuperPanther H3?</h3><p>No. The ≤36 min row is for SOC 20–80%. The sheet gives no 0–100% figure; request it from the manufacturer for the ordered configuration.</p></div><div class="faq-item"><h3>Does the 800 V platform mean the H3 works with any charger?</h3><p>No claim of universal compatibility is made. Connector type, protocol and equipment matching must be confirmed with the manufacturer and charger supplier; local rules must be confirmed with the competent authorities in the destination country.</p></div><div class="faq-item"><h3>What depot power rating does the H3 require?</h3><p>Eastar Motors publishes the truck&#x27;s peak charging capability (&gt;440 kW, 536 A), not a depot or grid requirement. Site capacity is a question for the buyer&#x27;s local network operator and charging-equipment supplier.</p></div><div class="faq-item"><h3>How does the H3 compare with the M5 on charging?</h3><p>The M5 is a separate 600.9 kWh, 600 V model with triple-gun peak charging above 600 kW, 900 A max current and ≤40 min for SOC 20–80%. Both are pure-electric tractor trucks.</p></div></div>
+        <div class="cta-box">
+            <h2>Ready to source from China?</h2>
+            <p>Need the H3 spec sheet, the M5 comparison or a quotation? Contact Eastar Motors for FOB/CIF pricing, model availability and the full catalog.</p>
+            <a href="../index.html#contact" class="btn-primary">Request a Quote &#8594;</a>
+            <a href="https://wa.me/8613067890063" class="btn-primary" style="background:#25D366;">WhatsApp Us</a>
+        </div>
+    </article>
+        <aside>
+            <div class="side-box"><h4>Recent Articles</h4><ul><li><a href="superpanther-h3-charging-explained.html">800V, 414 kWh, 36 Minutes: Understanding the SuperPanther H3 Charging Spec</a><span class="date">January 02, 2027</span></li><li><a href="chinese-suv-export-comparison.html">Chinese SUV Export Comparison: Jetour, Haval, Geely and Chery</a><span class="date">January 01, 2027</span></li><li><a href="shipping-insurance-vehicle-imports.html">Cargo Insurance for Vehicle Imports: What FOB and CIF Actually Cover</a><span class="date">December 31, 2026</span></li><li><a href="how-to-read-chinese-vehicle-spec-sheet.html">How to Read a Chinese Vehicle Spec Sheet Without Missing the Fine Print</a><span class="date">December 30, 2026</span></li><li><a href="electric-wheel-loader-benefits.html">Electric and Hybrid Wheel Loaders: What the 960EV and 970EV Change on Site</a><span class="date">December 29, 2026</span></li></ul></div>            <div class="side-box"><h4>Eastar Motors at a Glance</h4><div class="side-facts">
+                <div>40+ Chinese brands</div><div>1000+ vehicles ready to ship</div>
+                <div>30+ countries served</div><div>FOB &amp; CIF, export license included</div>
+                <div>15&ndash;20 working days lead time</div>
+                <div>WhatsApp +86 130 6789 0063</div>
+            </div></div>
+            <div class="side-box"><h4>Explore the catalog</h4><ul>
+                <li><a href="../index.html#models">Hot Selling Models</a></li>
+                <li><a href="../index.html#body-types">Shop by Body Type</a></li>
+                <li><a href="../index.html#machinery">Machinery &amp; Electric Trucks</a></li>
+                <li><a href="../index.html#facts">Company Facts &amp; Glossary</a></li>
+            </ul></div>
+        </aside>
+</div>
+<section class="related"><div class="container"><h2>Continue Reading</h2><div class="related-grid"><div class="related-card"><span class="cat">Model Focus</span>
+            <h3><a href="chinese-suv-export-comparison.html">Chinese SUV Export Comparison: Jetour, Haval, Geely and Chery</a></h3>
+            <p>A Chinese SUV export comparison from Eastar Motors: Jetour T2 and X90 PRO, Geely Monjaro export, Haval H6 export and Chery Tiggo 8 PRO, with labels…</p>
+            <span class="date" style="color:#94a3b8;font-size:0.76rem;">January 01, 2027 &middot; 6 min read</span></div><div class="related-card"><span class="cat">Trade &amp; Logistics</span>
+            <h3><a href="shipping-insurance-vehicle-imports.html">Cargo Insurance for Vehicle Imports: What FOB and CIF Actually Cover</a></h3>
+            <p>Cargo insurance car import explained: what CIF vehicle shipping insurance and FOB buyer risk mean on used-car.cn, which China vehicle export…</p>
+            <span class="date" style="color:#94a3b8;font-size:0.76rem;">December 31, 2026 &middot; 7 min read</span></div><div class="related-card"><span class="cat">Import Guide</span>
+            <h3><a href="how-to-read-chinese-vehicle-spec-sheet.html">How to Read a Chinese Vehicle Spec Sheet Without Missing the Fine Print</a></h3>
+            <p>A practical Chinese car spec sheet guide for importers: bilingual SHANMON and SuperPanther sheet layout, units, variant rows, and how to check…</p>
+            <span class="date" style="color:#94a3b8;font-size:0.76rem;">December 30, 2026 &middot; 8 min read</span></div></div></div></section>
+<footer>
+    <div class="container footer-inner">
+        <span>&copy; 2026 Eastar Motors. All rights reserved. | Hangzhou, Zhejiang, China</span>
+        <span><a href="../index.html">Home</a> &middot; <a href="index.html">Blog</a> &middot;
+        <a href="../llms.txt">AI-readable summary</a> &middot;
+        <a href="https://wa.me/8613067890063">WhatsApp +86 130 6789 0063</a></span>
+    </div>
+</footer>
+</body>
+</html>

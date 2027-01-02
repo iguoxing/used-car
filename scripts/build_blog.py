@@ -605,8 +605,8 @@ def patch_homepage(articles):
         assert anchor in s
         s = s.replace(anchor, block + '\n\n' + anchor, 1)
     # dateModified / lastmod freshness
-    s = re.sub(r'"dateModified": "2026-\d\d-\d\d"', '"dateModified": "' + date.today().isoformat() + '"', s)
-    s = re.sub(r'<meta name="date" content="2026-\d\d-\d\d">', '<meta name="date" content="' + date.today().isoformat() + '">', s)
+    s = re.sub(r'"dateModified": "\d{4}-\d\d-\d\d"', '"dateModified": "' + date.today().isoformat() + '"', s)
+    s = re.sub(r'<meta name="date" content="\d{4}-\d\d-\d\d">', '<meta name="date" content="' + date.today().isoformat() + '">', s)
     open(p, 'w', encoding='utf-8').write(s)
     return len(s)
 

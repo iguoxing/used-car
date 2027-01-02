@@ -5,8 +5,16 @@
     <link>https://used-car.cn/blog/</link>
     <description>Daily guides on importing Chinese vehicles, construction machinery and electric heavy trucks.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:08:08 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:51:10 +0800</lastBuildDate>
     <atom:link href="https://used-car.cn/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>800V, 414 kWh, 36 Minutes: Understanding the SuperPanther H3 Charging Spec</title>
+      <link>https://used-car.cn/blog/superpanther-h3-charging-explained.html</link>
+      <guid isPermaLink="true">https://used-car.cn/blog/superpanther-h3-charging-explained.html</guid>
+      <pubDate>Sat, 02 Jan 2027 08:00:00 +0800</pubDate>
+      <category>Electric Trucks</category>
+      <description>What the SuperPanther H3 charging spec actually says: 414 kWh, 800V, dual-gun &gt;440 kW, 536 A and SOC 20-80% in &lt;=36 min, plus the depot infrastructure questions importers must resolve.</description>
+    </item>
     <item>
       <title>Chinese SUV Export Comparison: Jetour, Haval, Geely and Chery</title>
       <link>https://used-car.cn/blog/chinese-suv-export-comparison.html</link>
@@ -158,14 +166,6 @@
       <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
       <category>Compliance</category>
       <description>What a third party car inspection China covers: used car accident history check China, odometer verification export, VIN plate vs export certificate matching, and the documents importers should request before payment.</description>
-    </item>
-    <item>
-      <title>How to Import Used Cars from China in 2026: A Step-by-Step Guide for Dealers</title>
-      <link>https://used-car.cn/blog/how-to-import-used-cars-from-china-2026.html</link>
-      <guid isPermaLink="true">https://used-car.cn/blog/how-to-import-used-cars-from-china-2026.html</guid>
-      <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
-      <category>Import Guide</category>
-      <description>A practical four-step workflow for dealers importing used and new Chinese vehicles, from compliance verification and third-party inspection to FOB/CIF shipping and market-ready inventory.</description>
     </item>
   </channel>
 </rss>

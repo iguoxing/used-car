@@ -121,6 +121,7 @@ Africa, Middle East, South America, Southeast Asia. Specific brand/market pairin
 
 ## 8. Published articles
 Eastar Motors publishes a daily export guide. Full article index: https://used-car.cn/blog/
+- 800V, 414 kWh, 36 Minutes: Understanding the SuperPanther H3 Charging Spec (2027-01-02, Electric Trucks): https://used-car.cn/blog/superpanther-h3-charging-explained.html
 - Chinese SUV Export Comparison: Jetour, Haval, Geely and Chery (2027-01-01, Model Focus): https://used-car.cn/blog/chinese-suv-export-comparison.html
 - Cargo Insurance for Vehicle Imports: What FOB and CIF Actually Cover (2026-12-31, Trade & Logistics): https://used-car.cn/blog/shipping-insurance-vehicle-imports.html
 - How to Read a Chinese Vehicle Spec Sheet Without Missing the Fine Print (2026-12-30, Import Guide): https://used-car.cn/blog/how-to-read-chinese-vehicle-spec-sheet.html
